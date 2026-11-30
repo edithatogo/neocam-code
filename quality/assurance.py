@@ -68,6 +68,8 @@ INPUT_FILES = (
     "tools/security/licenses/OpenGrep-LICENSE",
     "tools/security/rules-lock.json",
     "tools/security/reviewed-findings.json",
+    "tools/security/qodana.py",
+    "tools/security/qodana-lock.json",
 )
 
 

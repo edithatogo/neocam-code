@@ -1,0 +1,533 @@
+{
+  "generated_at": "2026-11-30T06:54:32.766050+00:00",
+  "run_id": "be2672d7-1c79-4fee-bb23-bcd8d1ae0289",
+  "profile": "pr",
+  "source_commit_at_execution": "f92dc3b45698b0f8ef031e39e7ab96233cd8e61b",
+  "input_fingerprint": "1d4d41c962a9b3f67cb60f24913223314f203294c29540eff425cec49fa3a95a",
+  "artifact_dependency_fingerprint": "17f443a9fc316654c8daf8a57869c3a3dd60389718a435fefc6b887ba5cd520b",
+  "run_finished": true,
+  "active_gate": null,
+  "complete_within_profile": true,
+  "full_local_assurance": false,
+  "release_ready": false,
+  "hosted_assurance": "Not independently verified by this local runner",
+  "environment": {
+    "python": "3.15.1 (main, Oct 21 2026, 17:48:50) [Clang 23.1.3 ]",
+    "executable": "/workspace/scratch/abb87169b50a/neocam-code-qodana/.venv/bin/python",
+    "packages": {
+      "numpy": "2.5.4",
+      "polars": "2.1.0",
+      "scipy": "1.18.1",
+      "scikit-learn": "1.9.1",
+      "pytest": "9.2.0",
+      "coverage": "7.17.0",
+      "ruff": "0.17.3",
+      "ty": "0.0.95",
+      "basedpyright": "1.40.2",
+      "hypothesis": "6.170.14",
+      "pytest-gremlins": "1.13.1",
+      "scalene": "2.4.0",
+      "pip-audit": "2.10.1",
+      "uv": "0.13.6",
+      "prek": "0.5.9",
+      "zizmor": "1.31.1",
+      "pytest-xdist": null,
+      "pytest-testmon": null
+    },
+    "pytest_plugin_autoload": null,
+    "notebook_startup_flag": "false"
+  },
+  "receipts": [
+    {
+      "gate": "pytest",
+      "status": "passed",
+      "returncode": 0,
+      "fingerprint": "1d4d41c962a9b3f67cb60f24913223314f203294c29540eff425cec49fa3a95a",
+      "command": [
+        "/workspace/scratch/abb87169b50a/neocam-code-qodana/.venv/bin/python",
+        "-m",
+        "coverage",
+        "run",
+        "-m",
+        "pytest",
+        "-q"
+      ],
+      "duration_seconds": 21.466385027000797,
+      "log": "verification/v43/pr/pytest.txt",
+      "log_sha256": "1a92922e7ef86f9c1e03ce11522e622a6819b3f1b1c87adf5d24b39429bc0b42",
+      "reason": ""
+    },
+    {
+      "gate": "inputs",
+      "status": "passed",
+      "returncode": 0,
+      "fingerprint": "1d4d41c962a9b3f67cb60f24913223314f203294c29540eff425cec49fa3a95a",
+      "command": [
+        "/workspace/scratch/abb87169b50a/neocam-code-qodana/.venv/bin/python",
+        "-m",
+        "quality.checks",
+        "inputs"
+      ],
+      "duration_seconds": 0.24623433899978409,
+      "log": "verification/v43/pr/inputs.txt",
+      "log_sha256": "faecf7754d32dfe4941ad1df10f55bede50b8d05a53e3f704a06fa1436af01a3",
+      "reason": ""
+    },
+    {
+      "gate": "context",
+      "status": "passed",
+      "returncode": 0,
+      "fingerprint": "1d4d41c962a9b3f67cb60f24913223314f203294c29540eff425cec49fa3a95a",
+      "command": [
+        "/workspace/scratch/abb87169b50a/neocam-code-qodana/.venv/bin/python",
+        "-m",
+        "quality.checks",
+        "context"
+      ],
+      "duration_seconds": 0.1451121999998577,
+      "log": "verification/v43/pr/context.txt",
+      "log_sha256": "684958ffdc1670c8df671c8203ae820f72799f9588864e97975964da3063b41e",
+      "reason": ""
+    },
+    {
+      "gate": "current_release",
+      "status": "passed",
+      "returncode": 0,
+      "fingerprint": "1d4d41c962a9b3f67cb60f24913223314f203294c29540eff425cec49fa3a95a",
+      "command": [
+        "/workspace/scratch/abb87169b50a/neocam-code-qodana/.venv/bin/python",
+        "-m",
+        "quality.artifacts",
+        "verify"
+      ],
+      "duration_seconds": 0.13354721300129313,
+      "log": "verification/v43/pr/current_release.txt",
+      "log_sha256": "987881139c346fae9435e4aaa54a72579fe2fb478c84afcdf6036fcae7b652fe",
+      "reason": ""
+    },
+    {
+      "gate": "source_integrity",
+      "status": "passed",
+      "returncode": 0,
+      "fingerprint": "1d4d41c962a9b3f67cb60f24913223314f203294c29540eff425cec49fa3a95a",
+      "command": [
+        "/workspace/scratch/abb87169b50a/neocam-code-qodana/.venv/bin/python",
+        "-m",
+        "quality.source_archive",
+        "--output",
+        "verification/v43/source_archive.json"
+      ],
+      "duration_seconds": 0.03462027399655199,
+      "log": "verification/v43/pr/source_integrity.txt",
+      "log_sha256": "eb08b9d6c4a3edb85b81ee6740cdb69122dddbedd1fb7430e2947efa46c1c8a9",
+      "reason": ""
+    },
+    {
+      "gate": "coverage",
+      "status": "passed",
+      "returncode": 0,
+      "fingerprint": "1d4d41c962a9b3f67cb60f24913223314f203294c29540eff425cec49fa3a95a",
+      "command": [
+        "/workspace/scratch/abb87169b50a/neocam-code-qodana/.venv/bin/python",
+        "-m",
+        "coverage",
+        "json",
+        "-o",
+        "verification/v43/coverage.json"
+      ],
+      "duration_seconds": 0.3093758219984011,
+      "log": "verification/v43/pr/coverage.txt",
+      "log_sha256": "9dbc5ad8f534563ce1f7a5b86372e15527973a2bd4339ee43dfc881b6aa9e7a5",
+      "reason": ""
+    },
+    {
+      "gate": "coverage_threshold",
+      "status": "passed",
+      "returncode": 0,
+      "fingerprint": "1d4d41c962a9b3f67cb60f24913223314f203294c29540eff425cec49fa3a95a",
+      "command": [
+        "/workspace/scratch/abb87169b50a/neocam-code-qodana/.venv/bin/python",
+        "-m",
+        "coverage",
+        "report",
+        "--fail-under=90"
+      ],
+      "duration_seconds": 0.25073466699541314,
+      "log": "verification/v43/pr/coverage_threshold.txt",
+      "log_sha256": "8bb66a812cd4e762a82eaa54f4eb5847cb57c6435cd8198ec387599f7ab83136",
+      "reason": ""
+    },
+    {
+      "gate": "core_coverage",
+      "status": "passed",
+      "returncode": 0,
+      "fingerprint": "1d4d41c962a9b3f67cb60f24913223314f203294c29540eff425cec49fa3a95a",
+      "command": [
+        "/workspace/scratch/abb87169b50a/neocam-code-qodana/.venv/bin/python",
+        "-m",
+        "coverage",
+        "report",
+        "--include=src/activity.py,src/deployment.py,src/configuration.py,src/equipment.py,src/pathways_v6.py,src/perspectives_v7.py,src/portfolios_v7.py,src/audit_v7.py",
+        "--fail-under=95"
+      ],
+      "duration_seconds": 0.1281531639979221,
+      "log": "verification/v43/pr/core_coverage.txt",
+      "log_sha256": "aa5a2bf7b4501f67c1de7357bb97e893471d1c454a3a8f642d1267553798a6d6",
+      "reason": ""
+    },
+    {
+      "gate": "ruff_lint",
+      "status": "passed",
+      "returncode": 0,
+      "fingerprint": "1d4d41c962a9b3f67cb60f24913223314f203294c29540eff425cec49fa3a95a",
+      "command": [
+        "/workspace/scratch/abb87169b50a/neocam-code-qodana/.venv/bin/python",
+        "-m",
+        "ruff",
+        "check",
+        "src",
+        "scripts",
+        "quality",
+        "tests"
+      ],
+      "duration_seconds": 0.06450175299687544,
+      "log": "verification/v43/pr/ruff_lint.txt",
+      "log_sha256": "82b3e6a6c090a57601d22943bd23fca9218d1031dbe5a7b754092f9a156b4f18",
+      "reason": ""
+    },
+    {
+      "gate": "ruff_format",
+      "status": "passed",
+      "returncode": 0,
+      "fingerprint": "1d4d41c962a9b3f67cb60f24913223314f203294c29540eff425cec49fa3a95a",
+      "command": [
+        "/workspace/scratch/abb87169b50a/neocam-code-qodana/.venv/bin/python",
+        "-m",
+        "ruff",
+        "format",
+        "--check",
+        "src",
+        "scripts",
+        "quality",
+        "tests"
+      ],
+      "duration_seconds": 0.041398288994969334,
+      "log": "verification/v43/pr/ruff_format.txt",
+      "log_sha256": "02eae0eec614f7dd9e5ec647c9e728a9b5668c203cb5bb4f7227070524c44795",
+      "reason": ""
+    },
+    {
+      "gate": "ty",
+      "status": "passed",
+      "returncode": 0,
+      "fingerprint": "1d4d41c962a9b3f67cb60f24913223314f203294c29540eff425cec49fa3a95a",
+      "command": [
+        "/workspace/scratch/abb87169b50a/neocam-code-qodana/.venv/bin/python",
+        "-m",
+        "ty",
+        "check",
+        "--error-on-warning"
+      ],
+      "duration_seconds": 0.9341877520055277,
+      "log": "verification/v43/pr/ty.txt",
+      "log_sha256": "82b3e6a6c090a57601d22943bd23fca9218d1031dbe5a7b754092f9a156b4f18",
+      "reason": ""
+    },
+    {
+      "gate": "basedpyright",
+      "status": "passed",
+      "returncode": 0,
+      "fingerprint": "1d4d41c962a9b3f67cb60f24913223314f203294c29540eff425cec49fa3a95a",
+      "command": [
+        "/workspace/scratch/abb87169b50a/neocam-code-qodana/.venv/bin/python",
+        "-m",
+        "basedpyright"
+      ],
+      "duration_seconds": 12.276745312003186,
+      "log": "verification/v43/pr/basedpyright.txt",
+      "log_sha256": "56882e01cb80173ef053c4096e4ee43e3123a15f5c0a06715f96988d48fbd91c",
+      "reason": ""
+    },
+    {
+      "gate": "hypothesis",
+      "status": "passed",
+      "returncode": 0,
+      "fingerprint": "1d4d41c962a9b3f67cb60f24913223314f203294c29540eff425cec49fa3a95a",
+      "command": [
+        "/workspace/scratch/abb87169b50a/neocam-code-qodana/.venv/bin/python",
+        "-m",
+        "pytest",
+        "quality/hypothesis_properties.py",
+        "-q"
+      ],
+      "duration_seconds": 1.8505938800008153,
+      "log": "verification/v43/pr/hypothesis.txt",
+      "log_sha256": "5e543f29a4eb05457b5977f4cbc260b68e523eb574deb26481d58901b0cffd5f",
+      "reason": ""
+    },
+    {
+      "gate": "gitleaks_tree",
+      "status": "passed",
+      "returncode": 0,
+      "fingerprint": "1d4d41c962a9b3f67cb60f24913223314f203294c29540eff425cec49fa3a95a",
+      "command": [
+        "/workspace/scratch/abb87169b50a/neocam-code-qodana/.tools/bin/gitleaks",
+        "dir",
+        "--redact=100",
+        "--report-format=json",
+        "--report-path=verification/v43/gitleaks-tree.json",
+        "."
+      ],
+      "duration_seconds": 2.0856364220016985,
+      "log": "verification/v43/pr/gitleaks_tree.txt",
+      "log_sha256": "701b630878368352fdc285bbf799ff86acd4cae6eaa2c551900784182d15a04a",
+      "reason": ""
+    },
+    {
+      "gate": "vale",
+      "status": "passed",
+      "returncode": 0,
+      "fingerprint": "1d4d41c962a9b3f67cb60f24913223314f203294c29540eff425cec49fa3a95a",
+      "command": [
+        "/workspace/scratch/abb87169b50a/neocam-code-qodana/.tools/bin/vale",
+        "--minAlertLevel=warning",
+        "README.md",
+        "AGENTS.md",
+        "GEMINI.md",
+        "conductor/runbook.md",
+        "conductor/decisions-v3.md"
+      ],
+      "duration_seconds": 0.04000534999795491,
+      "log": "verification/v43/pr/vale.txt",
+      "log_sha256": "b7d72907e11d2374257bd6b7525ac5f940284c376fa4e7a61836b43061093ae3",
+      "reason": ""
+    },
+    {
+      "gate": "privacy",
+      "status": "passed",
+      "returncode": 0,
+      "fingerprint": "1d4d41c962a9b3f67cb60f24913223314f203294c29540eff425cec49fa3a95a",
+      "command": [
+        "/workspace/scratch/abb87169b50a/neocam-code-qodana/.venv/bin/python",
+        "-m",
+        "quality.privacy",
+        "--output",
+        "verification/v43/privacy.json"
+      ],
+      "duration_seconds": 1.724288711004192,
+      "log": "verification/v43/pr/privacy.txt",
+      "log_sha256": "c3c39b6c007651853b4dddaf0acc473849fb7f0c4be28a7bdd3fae324e0236b5",
+      "reason": ""
+    },
+    {
+      "gate": "dependency_consistency",
+      "status": "passed",
+      "returncode": 0,
+      "fingerprint": "1d4d41c962a9b3f67cb60f24913223314f203294c29540eff425cec49fa3a95a",
+      "command": [
+        "uv",
+        "lock",
+        "--check",
+        "--offline"
+      ],
+      "duration_seconds": 0.030241984000895172,
+      "log": "verification/v43/pr/dependency_consistency.txt",
+      "log_sha256": "d4b198c7460819e07ff90bfb1d524271687e04f98893c336ecb2528109a382ba",
+      "reason": ""
+    },
+    {
+      "gate": "dependency_lock",
+      "status": "passed",
+      "returncode": 0,
+      "fingerprint": "1d4d41c962a9b3f67cb60f24913223314f203294c29540eff425cec49fa3a95a",
+      "command": [
+        "/workspace/scratch/abb87169b50a/neocam-code-qodana/.venv/bin/python",
+        "-m",
+        "quality.checks",
+        "lock"
+      ],
+      "duration_seconds": 0.06590491999668302,
+      "log": "verification/v43/pr/dependency_lock.txt",
+      "log_sha256": "117857fc0396f3a3d750b2c5c0214340cfb20f2f8d8e1edefeef7c3bc8425007",
+      "reason": ""
+    },
+    {
+      "gate": "native_versions",
+      "status": "passed",
+      "returncode": 0,
+      "fingerprint": "1d4d41c962a9b3f67cb60f24913223314f203294c29540eff425cec49fa3a95a",
+      "command": [
+        "/workspace/scratch/abb87169b50a/neocam-code-qodana/.venv/bin/python",
+        "-m",
+        "quality.checks",
+        "native_versions"
+      ],
+      "duration_seconds": 0.3133239870003308,
+      "log": "verification/v43/pr/native_versions.txt",
+      "log_sha256": "56ba3aefb985513ff01ce13a5632ef306ddd09810c07f3aa609c0c9ba4bfd3da",
+      "reason": ""
+    },
+    {
+      "gate": "locked_versions",
+      "status": "passed",
+      "returncode": 0,
+      "fingerprint": "1d4d41c962a9b3f67cb60f24913223314f203294c29540eff425cec49fa3a95a",
+      "command": [
+        "/workspace/scratch/abb87169b50a/neocam-code-qodana/.venv/bin/python",
+        "-m",
+        "quality.checks",
+        "versions"
+      ],
+      "duration_seconds": 0.09976770000503166,
+      "log": "verification/v43/pr/locked_versions.txt",
+      "log_sha256": "a54bebfe0188025acca120f0365009cfafed498c327e5fa742dea039f56dc8c8",
+      "reason": ""
+    },
+    {
+      "gate": "pip_audit",
+      "status": "passed",
+      "returncode": 0,
+      "fingerprint": "1d4d41c962a9b3f67cb60f24913223314f203294c29540eff425cec49fa3a95a",
+      "command": [
+        "/workspace/scratch/abb87169b50a/neocam-code-qodana/.venv/bin/python",
+        "-m",
+        "pip_audit",
+        "--local",
+        "--format=json",
+        "--output=verification/v43/pip-audit.json"
+      ],
+      "duration_seconds": 15.664138259999163,
+      "log": "verification/v43/pr/pip_audit.txt",
+      "log_sha256": "15950a68a7ed99c59779717acefdceb3f69cfd31bde67d2c954f2a3cea4d7955",
+      "reason": ""
+    },
+    {
+      "gate": "sbom",
+      "status": "passed",
+      "returncode": 0,
+      "fingerprint": "1d4d41c962a9b3f67cb60f24913223314f203294c29540eff425cec49fa3a95a",
+      "command": [
+        "/workspace/scratch/abb87169b50a/neocam-code-qodana/.venv/bin/python",
+        "-m",
+        "pip_audit",
+        "--local",
+        "--format=cyclonedx-json",
+        "--output=verification/v43/sbom.json"
+      ],
+      "duration_seconds": 1.0731818540007225,
+      "log": "verification/v43/pr/sbom.txt",
+      "log_sha256": "15950a68a7ed99c59779717acefdceb3f69cfd31bde67d2c954f2a3cea4d7955",
+      "reason": ""
+    },
+    {
+      "gate": "conductor_checkout",
+      "status": "passed",
+      "returncode": 0,
+      "fingerprint": "1d4d41c962a9b3f67cb60f24913223314f203294c29540eff425cec49fa3a95a",
+      "command": [
+        "/workspace/scratch/abb87169b50a/neocam-code-qodana/.venv/bin/python",
+        "-m",
+        "quality.checks",
+        "submodule"
+      ],
+      "duration_seconds": 0.08155227200040827,
+      "log": "verification/v43/pr/conductor_checkout.txt",
+      "log_sha256": "945558bcd28baa900d894e5f9d5ea28cfc652c7de8660f1f60f74e6f4f10804f",
+      "reason": ""
+    },
+    {
+      "gate": "polars_consistency",
+      "status": "passed",
+      "returncode": 0,
+      "fingerprint": "1d4d41c962a9b3f67cb60f24913223314f203294c29540eff425cec49fa3a95a",
+      "command": [
+        "/workspace/scratch/abb87169b50a/neocam-code-qodana/.venv/bin/python",
+        "-m",
+        "quality.polars_probe"
+      ],
+      "duration_seconds": 0.20094351599982474,
+      "log": "verification/v43/pr/polars_consistency.txt",
+      "log_sha256": "16a27d1401b95186733bc388b5f59a095931afd8486c4758177b8c9c2873f684",
+      "reason": ""
+    },
+    {
+      "gate": "actionlint",
+      "status": "passed",
+      "returncode": 0,
+      "fingerprint": "1d4d41c962a9b3f67cb60f24913223314f203294c29540eff425cec49fa3a95a",
+      "command": [
+        "/workspace/scratch/abb87169b50a/neocam-code-qodana/.tools/bin/actionlint",
+        "-color"
+      ],
+      "duration_seconds": 0.010620073000609409,
+      "log": "verification/v43/pr/actionlint.txt",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "reason": ""
+    },
+    {
+      "gate": "zizmor",
+      "status": "passed",
+      "returncode": 0,
+      "fingerprint": "1d4d41c962a9b3f67cb60f24913223314f203294c29540eff425cec49fa3a95a",
+      "command": [
+        "/workspace/scratch/abb87169b50a/neocam-code-qodana/.venv/bin/zizmor",
+        "--offline",
+        "--persona=pedantic",
+        ".github/workflows"
+      ],
+      "duration_seconds": 0.0655238610052038,
+      "log": "verification/v43/pr/zizmor.txt",
+      "log_sha256": "49eb2122d852ed6224ba6aa7ac0facbf06ab9eece00b5cf3b525c172a14f2281",
+      "reason": ""
+    },
+    {
+      "gate": "prek_config",
+      "status": "passed",
+      "returncode": 0,
+      "fingerprint": "1d4d41c962a9b3f67cb60f24913223314f203294c29540eff425cec49fa3a95a",
+      "command": [
+        "/workspace/scratch/abb87169b50a/neocam-code-qodana/.venv/bin/prek",
+        "validate-config",
+        ".pre-commit-config.yaml"
+      ],
+      "duration_seconds": 0.014696532998641487,
+      "log": "verification/v43/pr/prek_config.txt",
+      "log_sha256": "9bb71d01e1853ddf1f1f6cf678a14e0be7438b44656de75074d23ef4bd11d8d1",
+      "reason": ""
+    }
+  ],
+  "problems": [],
+  "review": "Author review; not an independent review",
+  "evidence_reuse": "pytest and coverage derive from one covered suite in PR/full profiles",
+  "required_gates": [
+    "pytest",
+    "inputs",
+    "context",
+    "current_release",
+    "source_integrity",
+    "coverage",
+    "coverage_threshold",
+    "core_coverage",
+    "ruff_lint",
+    "ruff_format",
+    "ty",
+    "basedpyright",
+    "hypothesis",
+    "gitleaks_tree",
+    "vale",
+    "privacy",
+    "dependency_consistency",
+    "dependency_lock",
+    "native_versions",
+    "locked_versions",
+    "pip_audit",
+    "sbom",
+    "conductor_checkout",
+    "polars_consistency",
+    "actionlint",
+    "zizmor",
+    "prek_config"
+  ],
+  "updated_at": "2026-11-30T06:55:32.316524+00:00",
+  "artifact_dependency_fingerprint_end": "17f443a9fc316654c8daf8a57869c3a3dd60389718a435fefc6b887ba5cd520b"
+}
