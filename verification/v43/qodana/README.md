@@ -149,3 +149,15 @@ One captured Conductor checkout log contains its original trailing-space blank
 line. That log is retained byte-for-byte so its receipt digest remains valid;
 first-party changes pass the whitespace check. No validation result or log was
 rewritten to make an evidence check appear successful.
+
+## Hosted startup correction
+
+At initial published head `b235edd7019a86d93a6c510d35cc15eaba7630a2`,
+the existing hosted assurance, static security, privacy and dependency checks
+passed, but the new workflow had a startup failure before creating any job.
+Run `46370346831` explicitly rejected its newer harden-runner commit under
+the repository action allowlist. The workflow now uses the same permitted
+`46b06cea07f9e64621fdf066ba77ac6915163d43` pin as existing repository workflows.
+No action policy, permission, required check, scanner or source scope changed.
+Because workflow bytes participate in the source fingerprint, a fresh PR-profile
+receipt is recorded separately under `verification/v44`; v43 stays historical.
