@@ -39,3 +39,25 @@ for row in rows:
 ```
 
 The GitHub-rendered Mermaid diagram in the README is a conceptual model overview, not a patient-level pathway specification.
+
+## Clinical association figure
+
+The second vector figure uses `analysis.effect` in the same release's `resolved_inputs.json`. The point and interval are drawn on a common base-2 logarithmic scale, with the no-association reference at 1. The interval is the reported confidence interval, not a simulation interval. The source is [Haynes et al. (2020)](https://pubmed.ncbi.nlm.nih.gov/32081766/).
+
+```python
+import json
+import math
+from pathlib import Path
+
+release = Path("outputs/aggregate-20261123-release")
+effect = json.loads((release / "resolved_inputs.json").read_text())["analysis"]["effect"]
+
+def position(odds_ratio):
+    return round(95 + 770 * math.log2(odds_ratio / 0.125) / 4, 2)
+
+for key in ("lower", "odds_ratio", "upper"):
+    print(key, effect[key], position(effect[key]))
+print("reference", position(1))
+```
+
+The two generated SVGs contain the calculated geometry as vector code and can be viewed or modified without a plotting dependency. The numerical inputs remain the authoritative source.

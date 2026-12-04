@@ -49,6 +49,8 @@ The model distinguishes consultation contacts from clinical episodes, resource c
 
 These are simulated results for two hypothetical ten-facility networks with 250 assumed annual contacts each, not national totals, observed effects or cash savings. The comparison is against telephone-only care under the reported-effect, conditional-expansion decision set, from the health-system perspective. Equivalent clinical effects across eligible equipment are assumed. The international example uses reference AUD, not a currency or purchasing-power conversion.
 
+![Published adjusted odds ratio and confidence interval, with a logarithmic axis](docs/figures/published-transfer-association.svg)
+
 The primary effect scenario uses a published adjusted odds ratio of 0.48 (95% CI 0.26–0.90) for transfer within 24 hours after consultation ([Haynes et al., 2020](https://pubmed.ncbi.nlm.nih.gov/32081766/)). This is an observational association. Mapping it to eventual transfers requires an explicit extrapolation; the model also tests attenuated, skeptical and null effects. No mortality or QALY benefit is inferred in this analysis.
 
 See [results and interpretation](docs/results.md) and [figure provenance](docs/figures/README.md).
