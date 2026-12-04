@@ -36,18 +36,18 @@ showing the consequences of those assumptions explicitly.
 
 | Input | Audited value or rule | Status and use |
 |---|---|---|
-| CHHHS maternal flow | 2,852 resident mothers; 2,775 delivered in CHHHS and 51 in Townsville; 3,066 mothers delivered in CHHHS regardless of residence. | Observed 2022; catchment context. Mothers are not babies or neonatal consultations. |
-| TCHHS maternal flow | 389 resident mothers; 255 delivered in CHHHS, 99 in TCHHS and 19 in Townsville. | Observed 2022; regional context and redistribution scenarios. |
+| district service maternal flow | 2,852 resident mothers; 2,775 delivered in district service and 51 in Townsville; 3,066 mothers delivered in district service regardless of residence. | Observed 2022; catchment context. Mothers are not babies or neonatal consultations. |
+| neighbouring service maternal flow | 389 resident mothers; 255 delivered in district service, 99 in neighbouring service and 19 in Townsville. | Observed 2022; regional context and redistribution scenarios. |
 | Queensland birth inventory | 46,711 public-facility babies; 13,741 private; 350 home/freebirths; 602 born before arrival; total 61,404. | Observed 2022; source check for the existing facility inventory. Includes stillbirths. |
 | Nursery transfer matrix | 1,508 livebirths transferred; excludes born before arrival. | Observed 2022; state calibration, not eligible consultation incidence. |
 | RSQ observation unit | 31,345 records but 30,752 distinct published Unique IDs; age is N/A in every record. | FY2024/25 data-quality context. Repeated IDs have unresolved meaning. |
-| RSQ perinatal diagnostic subgroup | 1,136 records, 1,112 distinct IDs; referring CHHHS 76, TCHHS 12 and Townsville 117 records. | Observed FY2024/25; diagnostic subgroup, not an age-defined neonatal cohort. |
+| RSQ perinatal diagnostic subgroup | 1,136 records, 1,112 distinct IDs; referring district service 76, neighbouring service 12 and Townsville 117 records. | Observed FY2024/25; diagnostic subgroup, not an age-defined neonatal cohort. |
 | RSQ subgroup mode mix | With retrieval-personnel transfer: road 271, fixed wing 319, rotary wing 121, grouped mode unknown 25. | Conditional descriptive context: 736 records, 711 with known mode. |
 | RSQ cost responsibility | Fixed-wing payment follows accepted referral and asset tasking; RSQ coordination and RSQ-provided retrieval medical staff are excluded from HHS charges. | Current policy context, effective 19 June 2026. Not a tariff or avoidable-cost fraction. |
 | Weipa activity and video | 32 births in 2025, 14 in 2024; birthing resumed 22 May 2024; installed video capability publicly reported in July 2026. | Observed service facts; candidate estate/volume scenario. Uptime and uptake are unmeasured. |
 | Cooktown activity | Birthing resumed 14 September 2026; approximately 40 annual births expected. | Prospective planning scenario, not an observed annual count. |
-| Transport marginal costs | Current neonatal tariffs, cancellation charges and avoidable financial/resource costs were not verified publicly. | Missing parameter; high-value CHHHS aggregate request. |
-| Eligible CHHHS consultations | Matched eligible-episode, consultation and outcome denominators are not supplied by these public sources. | Missing parameter; high-value CHHHS aggregate request. |
+| Transport marginal costs | Current neonatal tariffs, cancellation charges and avoidable financial/resource costs were not verified publicly. | Missing parameter; high-value district service aggregate request. |
+| Eligible district service consultations | Matched eligible-episode, consultation and outcome denominators are not supplied by these public sources. | Missing parameter; high-value district service aggregate request. |
 
 Sources are the [Queensland PDC chapter 8 tables][pdc], [RSQ activity resource][rsq],
 [current RSQ directive][directive], [Weipa birth report][weipa-births],
@@ -141,9 +141,9 @@ transportability, service-configuration scenarios and cost realization remain
 separate. Missing tariffs and cohort definitions are not resolved by assigning
 narrow probability distributions.
 
-## Small CHHHS request with the highest decision value
+## Small district service request with the highest decision value
 
-Start with the latest complete 12-month aggregate for the covered CHHHS services;
+Start with the latest complete 12-month aggregate for the covered district service services;
 add up to three annual totals if readily available. The existing
 [aggregate request](../conductor/tracks/project-information/aggregate-transfer-request.md)
 provides the fuller definitions. Prioritize:
@@ -162,7 +162,7 @@ provides the fuller definitions. Prioritize:
 
 Broad acuity/gestation bands, receiving bed-days and family travel costs are
 optional additions when they could change a decision. Site/month breakdowns
-are useful only when available counts and coverage support them. Annual CHHHS
+are useful only when available counts and coverage support them. Annual district service
 aggregates are a sufficient starting point; patient-level data are not required
 to populate this decision model. Use the existing aggregate release process,
 keeping suppressed, unknown and zero counts distinct.

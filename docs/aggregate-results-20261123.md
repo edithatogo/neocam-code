@@ -21,8 +21,8 @@ assumptions, so the ranking is not an observed device-effect comparison.
 | Setting | Facilities | Policy with highest expected resource saving | Mean annual saving, reference AUD | Probability optimal within this decision set |
 |---|---:|---|---:|---:|
 | Existing pilot | 3 | Retain pilot equipment | 32,007 | 93.7% |
-| CHHHS | 10 | Retain pilot; expand with OBSBOT scenario | 80,457 | 85.5% |
-| CHHHS and TCHHS | 14 | Retain pilot; expand with OBSBOT scenario | 79,428 | 78.9% |
+| Modelled district network | 10 | Retain pilot; expand with OBSBOT scenario | 80,457 | 85.5% |
+| Modelled combined regional network | 14 | Retain pilot; expand with OBSBOT scenario | 79,428 | 78.9% |
 | Illustrative Queensland spokes | 33 | Retain pilot; expand with OBSBOT scenario | 877,832 | 95.2% |
 | Australian transferability example | 10 assumed | OBSBOT expansion scenario | 220,197 | 94.9% |
 | International transferability example | 10 assumed | OBSBOT expansion scenario | 163,825 | 95.1% |
@@ -33,16 +33,16 @@ perspective. The Australian and international rows are illustrative networks wit
 250 annual contacts each; they are not national totals. International cost overrides
 remain reference-AUD scenarios, with no exchange-rate or purchasing-power conversion.
 
-For CHHHS, the mean improvement from expansion over retaining the pilot alone is
+For the modelled district network, the mean improvement from expansion over retaining the pilot alone is
 AUD 48,450 per year. The expansion-versus-telephone PSA has a 95% simulation
 interval of approximately minus AUD 25,329 to plus AUD 281,184, and an 88.7%
 probability of positive resource savings. Its mean saving has Monte Carlo standard
 error AUD 565. The expected reduction is 12.9 eventual transfers per year under
 the declared endpoint extrapolation. These are model outputs, not observed effects
-or cash receipts. Cost-only annual EVPI across the conditional CHHHS policy set is
+or cash receipts. Cost-only annual EVPI across the conditional district policy set is
 AUD 2,073; it is not a total value for all possible clinical research.
 
-## What changes the CHHHS conclusion
+## What changes the modelled district conclusion
 
 | Effect or structural scenario | Mean annual resource saving, AUD | Probability of positive resource saving |
 |---|---:|---:|
@@ -55,7 +55,7 @@ AUD 2,073; it is not a total value for all possible clinical research.
 | Initial rather than eventual endpoint mapping | 72,900 | 87.1% |
 | Additional rescue probability of 5 percentage points | 51,453 | 77.5% |
 
-Source: [scenario table](../outputs/aggregate-20261123-release/scenarios.csv), CHHHS OBSBOT
+Source: [scenario table](../outputs/aggregate-20261123-release/scenarios.csv), district service OBSBOT
 expansion, `net_saving`. All non-effect assumptions retain their declared priors.
 The effect is the reported adjusted association OR 0.48, 95% CI 0.26–0.90;
 log-scale standard error is 0.3167635542. The study's outcome is transfer within
@@ -67,7 +67,7 @@ is inferred. The other reported evidence parameters are in the
 
 ## Cash implications
 
-The deterministic CHHHS expansion scenario requires AUD 48,541 first-year programme
+The deterministic district expansion scenario requires AUD 48,541 first-year programme
 cash expenditure, including AUD 31,500 for seven new installations, and AUD 146,705
 over five years. These include the retained pilot and the modelled replacement
 schedule. They are not the incremental cost above an already funded pilot budget.
@@ -81,7 +81,7 @@ minus AUD 63,446 and minus AUD 273,598. First-year break-even requires capture o
 
 These capture fractions are financial scenarios, not measured invoice savings.
 The public RSQ directive establishes relevant payment responsibilities but does
-not provide neonatal tariffs or cancellation charges. Actual CHHHS mode, tasking
+not provide neonatal tariffs or cancellation charges. Actual district mode, tasking
 and invoice aggregates would refine this part of the decision first.
 
 ## Refresh and evidence status

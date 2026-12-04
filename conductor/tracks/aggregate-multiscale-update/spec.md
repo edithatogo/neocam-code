@@ -3,7 +3,7 @@
 Authority: owner direction, 23 November 2026. Implement once privately, then promote
 the reviewed public-safe file delta. Execution and acceptance require their own evidence.
 
-Use the current model to evaluate aggregate CHHHS, regional, Queensland, Australian
+Use the current model to evaluate aggregate district service, regional, Queensland, Australian
 and international scenarios. The reported effect and confidence interval are primary;
 transportability and structural assumptions remain explicit alternatives. Provide
 deterministic, sensitivity, scenario PSA and budget outputs in a new directory.
