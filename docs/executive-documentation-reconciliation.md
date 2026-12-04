@@ -16,3 +16,7 @@ The shared file identities are:
 | `docs/reproducibility.md` | `ee2b6650689f8c065e473c56cfc0968ccb8091bb` |
 
 No private numerical output or source material is promoted. The new figures use the published November release; the historical manifests and model inputs are not altered. The public-facing layer is institution-neutral; technical identifiers, source citations and sealed historical evidence retain their original meaning. This is a documentation projection, not a new analysis or clinical validation. The separate public PR and exact-commit acceptance govern delivery.
+
+## Editorial projection
+
+Neutralise organisation references in editable research narrative and active planning documents; retain actual geographic context, numerical results, original source citations, exact code keys and link destinations. The neutral README and companion documents form the current executive-facing publication layer. Historical output reports, evidence registers and verification receipts are not rewritten: their byte identities and attribution are part of the reproducibility contract. The presentation does not assert that all files in the public tree or prior commits are de-identified.

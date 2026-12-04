@@ -18,7 +18,7 @@ The owner authorised the [aggregate multiscale update](tracks/aggregate-multisca
 Reuse the existing numerical model, NumPy sampling and installed voiage 3.1.0;
 keep Polars as the only DataFrame engine. Reported evidence with its reported
 uncertainty is the primary new scenario. Aggregate public data can parameterise
-each geographic level; suitable CHHHS aggregates may refine it without requiring
+each geographic level; suitable district service aggregates may refine it without requiring
 unit-level records. Keep transportability and structural assumptions explicit.
 
 This scientific increment may add parameter/configuration inputs and new output

@@ -24,7 +24,7 @@ and the original release's no-new-parameter scope; retained v13 inputs and resul
 remain unchanged. The published estimate and its reported confidence interval define
 the primary new evidence scenario. Transportability, attenuated, skeptical, null,
 timing and fiscal assumptions remain explicit alternatives. Aggregate inputs support
-CHHHS, regional, Queensland, Australian and international decision scenarios.
+district service, regional, Queensland, Australian and international decision scenarios.
 Patient-level data and a prospective registry are optional refinements, not execution
 prerequisites. No new framework, learned surrogate or orchestration layer is required.
 

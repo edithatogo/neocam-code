@@ -9,11 +9,10 @@ The historical closeout and tasks below retain their original scope and date.
 
 ## Scope
 
-Use reported evidence and available aggregates to inform CHHHS, CHHHS–Torres and
-Cape, Queensland, Australian and international decision scenarios. The primary new
+Use reported evidence and available aggregates to inform district service, combined regional network, Queensland, Australian and international decision scenarios. The primary new
 effect scenario uses the published estimate and confidence interval directly.
 Transportability, attenuated, skeptical, null, timing and fiscal scenarios remain
-separate. Local CHHHS aggregate data can refine named parameters; unit-level data,
+separate. Local district service aggregate data can refine named parameters; unit-level data,
 a prospective registry and perfect fiscal information are not entry requirements.
 
 Reuse `src.configuration`, the current pathway/deployment kernel, existing sampling,
@@ -95,7 +94,7 @@ numerical outputs are verified within the retained local-check scope.
 | Issue | Acceptance boundary |
 |---|---|
 | [neocam #13](https://github.com/edithatogo/neocam/issues/13) | Diagnose the actual execution failure and obtain executed, passing private required checks. |
-| [neocam #14](https://github.com/edithatogo/neocam/issues/14) | Map targeted CHHHS/fiscal aggregates to named inputs and report their decision impact; preserve the fiscal owner. |
+| [neocam #14](https://github.com/edithatogo/neocam/issues/14) | Map targeted district service/fiscal aggregates to named inputs and report their decision impact; preserve the fiscal owner. |
 | [neocam #15](https://github.com/edithatogo/neocam/issues/15) | Refresh manuscript/briefs from the verified release, preserving author originals and checking tables, citations and rendering. |
 | [neocam-code #12](https://github.com/edithatogo/neocam-code/issues/12) | Calibrate a named regional/state/country decision with useful aggregates, uncertainty and a fresh verified result. |
 
