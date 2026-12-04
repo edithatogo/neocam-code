@@ -1,0 +1,18 @@
+# Executive documentation reconciliation — 4 December 2026
+
+This editorial increment originates in the private research branch (commit `3963bfc2015a5bbae8d65b5588fa781b405575f7`, private PR #16). Only the new, explicitly authored public-safe documents and SVGs are promoted. The public README omits the private-checkout note; the older private research and historical snapshot remain separate.
+
+The shared file identities are:
+
+| Path | Private authoring blob SHA |
+| --- | --- |
+| `assets/neocam-banner.svg` | `da0b77bc92473e4aa2c9b4c5ad96ecbe2ff86c7d` |
+| `docs/figures/illustrative-resource-savings.svg` | `16181f96ac45e3bf56d39bde60c4cbc9844126b1` |
+| `docs/figures/README.md` | `c12b584fae5e8e2b970357b6042490bab3d8e7d5` |
+| `docs/executive-summary.md` | `ebdb6297cefccd389e5708230be340f535f03dfb` |
+| `docs/methodology.md` | `14bfad6ab0b0f7fbb92667af764bac7897a51840` |
+| `docs/results.md` | `09490e384b8506a82eef64f150a4367b2ff95b71` |
+| `docs/limitations.md` | `567e8f2ea095993df1104399c6457ee12bfc58cc` |
+| `docs/reproducibility.md` | `ee2b6650689f8c065e473c56cfc0968ccb8091bb` |
+
+No private numerical output or source material is promoted. The new figures use the published November release; the historical manifests and model inputs are not altered. The public-facing layer is institution-neutral; technical identifiers, source citations and sealed historical evidence retain their original meaning. This is a documentation projection, not a new analysis or clinical validation. The separate public PR and exact-commit acceptance govern delivery.
