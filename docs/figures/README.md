@@ -26,7 +26,8 @@ with Path("outputs/aggregate-20261123-release/decisions.csv").open(
         and row["perspective"] == "health_system"
         and row["mean_optimal"] == "True"
     ]
-assert len(rows) == 2
+if len(rows) != 2:
+    raise ValueError(f"Expected two illustrative decision rows; got {len(rows)}")
 for row in rows:
     saving = float(row["expected_net_saving"])
     probability = float(row["probability_optimal"])
