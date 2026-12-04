@@ -16,7 +16,7 @@ routes its save through it.
 
 ## Why it is needed
 
-`assets/Briefing_note.docx` and `assets/chhhs-powerpoint-template.pptx` are authentic
+The original private briefing and presentation templates are authentic
 corporate files. Their `docProps/core.xml` names the people who last edited them, and the
 PowerPoint template's `docProps/app.xml` names the organisation. python-docx and
 python-pptx preserve those parts on save, so before this helper every generated document

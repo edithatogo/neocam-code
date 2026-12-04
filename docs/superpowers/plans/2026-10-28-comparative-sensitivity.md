@@ -21,7 +21,7 @@ sunk vs new capital; training/test leakage; allocation vs cash; deterministic fr
   explanation. Exact-model comparison and numerical stability verification.
 - [ ] Task 5 — evidence/v5: verify current journal scope, requirements and fees using publishers;
   write submission strategy, evidence boundaries and CHEERS readiness map.
-- [ ] Task 6 — scripts/build_artifacts_v5.py and authoring workflow: two-page authentic CHHHS
+- [ ] Task 6 — scripts/build_artifacts_v5.py and authoring workflow: two-page authentic district service
   plan, supplement, plots/tables, workbook and slides. Render and inspect final outputs.
 - [ ] Task 7 — current state and scoped/full receipts; commit, create ZIP/bundle, independently
   restore and run tests. No release success while required gates remain unavailable.
