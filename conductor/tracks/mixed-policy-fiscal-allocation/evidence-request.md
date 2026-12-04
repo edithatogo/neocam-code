@@ -8,8 +8,8 @@ vault, with a checksum and a non-confidential synthesis in the repository.
 
 | Priority | Evidence | Minimum useful fields | Decision it resolves |
 |---|---|---|---|
-| 1 | Retrieval charging schedule plus an aggregate invoice reconciliation | Financial period, referring HHS, mode, charged unit and aggregate quantity, asset/crew/escort/ground-leg inclusions, fixed availability, cancellation before/after tasking, actual charged amount and liable budget | Whether fewer clinically appropriate retrievals reduce CHHHS expenditure, and by how much |
-| 2 | Programme/asset funding and hub agreement | Site/device owner, purchasing and replacement budget, grant restrictions, local staffing, pooled hub capacity, recharge basis | Which programme costs actually fall on CHHHS rather than another budget |
+| 1 | Retrieval charging schedule plus an aggregate invoice reconciliation | Financial period, referring HHS, mode, charged unit and aggregate quantity, asset/crew/escort/ground-leg inclusions, fixed availability, cancellation before/after tasking, actual charged amount and liable budget | Whether fewer clinically appropriate retrievals reduce district service expenditure, and by how much |
+| 2 | Programme/asset funding and hub agreement | Site/device owner, purchasing and replacement budget, grant restrictions, local staffing, pooled hub capacity, recharge basis | Which programme costs actually fall on district service rather than another budget |
 | 3 | Receiving and origin-care settlements | Aggregate destination/HHS routing, inter-HHS payment basis, incremental payment or cash release | Whether resource changes translate into district or state cash |
 | 4 | Family and government funding rules | Applicable subsidy eligibility, reimbursement basis and marginal funding response | Consumer, state and Commonwealth scenarios |
 

@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="230" viewBox="0 0 960 230" role="img" aria-labelledby="title desc">
+<title id="title">Neocam — Health economics of neonatal teleconsultation</title>
+<desc id="desc">Independent research and decision analytics; schematic video consultation icon.</desc>
+<rect width="960" height="230" rx="14" fill="#112f40"/>
+<g fill="none" stroke="#83d1cc" stroke-width="3" stroke-linejoin="round"><rect x="36" y="52" width="98" height="72" rx="9"/><path d="M134 72l24-14v60l-24-14M47 89h15l8-14 12 29 10-18 7 3h21M85 124v16m-21 0h42"/></g>
+<g font-family="system-ui, sans-serif" fill="#fff"><text x="190" y="67" font-size="42" font-weight="700" letter-spacing="3">NEOCAM</text><text x="190" y="110" font-size="26" font-weight="600">Health economics of neonatal teleconsultation</text><text x="190" y="148" font-size="19" fill="#c1e4e2">Clinical pathways · Resource allocation · Investment decisions</text><text x="190" y="195" font-size="14" fill="#c1e4e2" letter-spacing="2">OPEN-SOURCE RESEARCH / DECISION ANALYTICS</text></g>
+</svg>
