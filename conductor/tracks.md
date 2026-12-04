@@ -19,10 +19,40 @@ Link: [./tracks/v13-02-policies/](./tracks/v13-02-policies/)
 Link: [./tracks/v13-03-review/](./tracks/v13-03-review/)
 
 ---
+## Completed implementation — updated 24 November 2026
+
+## [x] Track: Aggregate multiscale update — public analysis merged
+
+The [track plan](tracks/aggregate-multiscale-update/plan.md) and
+[recommendation/issue index](../docs/aggregate-closeout-20261123.md) record the
+completed private-first implementation, current results and public promotion.
+Public PR-scope checks passed at the recorded release snapshot. Follow-ups are
+[private execution](https://github.com/edithatogo/neocam/issues/13),
+[district service/fiscal aggregates](https://github.com/edithatogo/neocam/issues/14),
+[manuscript/briefs](https://github.com/edithatogo/neocam/issues/15) and
+[wider calibration](https://github.com/edithatogo/neocam-code/issues/12).
+Unit-level data are optional. Public PR #11 is now merged; the private type defect is repaired, but private hosted delivery remains blocked. The versioned editorial packet and remaining issues are reconciled in the [24 November record](../docs/aggregate-implementation-20261124.md). Full release acceptance retains its own evidence.
+
 ## Active work
 
 ## [~] Track: Mixed-policy fiscal allocation
 Link: [track plan](tracks/mixed-policy-fiscal-allocation/). Fiscal shares await payment, routing and subsidy evidence.
+
+## Current-state reconciliation — 23 November 2026
+
+The retained private research parent is PR #4; the aggregate increment is developed
+there before an explicit file promotion to `neocam-code`. The public parent is
+`6abe7be099a55531fc388221937dda583343cf03`. No private Git history, unpublished
+manuscript, source original or unreleased local aggregate is imported. Preserve public
+source-withheld identities and use `neocam-public` only as a historical snapshot.
+
+Historical dispositions below retain their dates and acceptance identities. References
+to PR #3 and mandatory human advisory returns describe earlier states. The owner's
+5 November agent advisory policy governs current work; it does not establish human
+validation. Existing sensitivity, VoI, registry, fiscal and geographic implementations
+are reused. The fiscal track and its owner remain active for empirical charging and
+cash-capture evidence. New outputs, review and promotion require their own receipts;
+historical passes are not acceptance of this increment.
 
 ## Archived tracks, 2 November 2026
 
@@ -51,3 +81,7 @@ Terminal local evidence is in `verification/v13/manuscript-preparation/terminal-
 ## Public-safe consolidation — 6 November 2026
 
 The scoped [public-safe port](../docs/public-safe-consolidation.md) preserves existing analysis code and adds a native security regression control. Protected PR delivery remains pending. Manuscript, original history, evidence and Word edits stay private. The fiscal allocation track remains open.
+
+## Executive-facing research documentation — 4 December 2026
+
+[Documentation reconciliation](../docs/executive-documentation-reconciliation.md) records the private-first authoring, shared assets, public presentation and exact-source checks required for delivery. No model inputs, calculation outputs or clinical/fiscal validation status change. The executive presentation uses the already-published November analysis; historical evidence and source identities remain separately traceable.
