@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+message: If you use this research software, please cite it using this metadata and identify the exact release or commit used.
+title: "Neocam: Health economics and decision modelling for neonatal teleconsultation"
+type: software
+authors:
+- name: Neocam model code project
+repository-code: https://github.com/edithatogo/neocam-code
+license: Apache-2.0
+keywords:
+- neonatal teleconsultation
+- health economics
+- decision modelling
+- probabilistic sensitivity analysis
+- value of information
