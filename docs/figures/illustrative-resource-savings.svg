@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="330" viewBox="0 0 960 330" role="img" aria-labelledby="title desc">
+<title id="title">Illustrative expected annual health-system resource savings</title>
+<desc id="desc">Australian and international hypothetical networks compared with telephone-only care, in reference Australian dollars.</desc>
+<rect width="960" height="330" rx="12" fill="#f7fafb"/>
+<g font-family="system-ui, sans-serif" fill="#173647"><text x="30" y="37" font-size="24" font-weight="700">Illustrative annual resource savings</text><text x="30" y="65" font-size="15">10 facilities · 250 assumed contacts per year · relative to telephone-only care</text>
+<text x="30" y="122" font-size="17" font-weight="600">Australian example</text><rect x="255" y="105" width="565" height="25" rx="4" fill="#e4ecee"/><rect x="255" y="105" width="497.65" height="25" rx="4" fill="#247d83"/><text x="930" y="124" font-size="17" text-anchor="end" font-weight="700">A$220,197</text><text x="255" y="154" font-size="14">94.9% probability optimal within modelled decision set</text>
+<text x="30" y="217" font-size="17" font-weight="600">International example</text><rect x="255" y="200" width="565" height="25" rx="4" fill="#e4ecee"/><rect x="255" y="200" width="370.24" height="25" rx="4" fill="#247d83"/><text x="930" y="219" font-size="17" text-anchor="end" font-weight="700">A$163,825</text><text x="255" y="249" font-size="14">95.1% probability optimal within modelled decision set</text>
+<text x="30" y="302" font-size="14">Conditional simulation estimates, not observed savings or cash released.</text></g>
+</svg>

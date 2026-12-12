@@ -2,7 +2,7 @@
 
 | Decision question | Method actually implemented | Limit |
 |---|---|---|
-| What if the pilot expands within CHHHS or across CHHHS/TCHHS? | Four named hospital/emergency portfolios, historical census plus reopening/readiness scenarios | Not all primary health centres; per-site casemix proxies |
+| What if the pilot expands within district service or across combined regional network? | Four named hospital/emergency portfolios, historical census plus reopening/readiness scenarios | Not all primary health centres; per-site casemix proxies |
 | Who bears costs and who benefits? | Shared-draw component ledger; health, provider, patient/family and fiscal allocation views | Fiscal response illustrative; provider costs before unverified revenue effects |
 | Does perspective alter a fixed decision? | Directional expected VoP with explicit source/target ties | Cost-only reference; not a new clinical valuation |
 | Could health benefits justify added costs? | Required-QALY thresholds; instrument-separated utility bridge | No video mortality/neurodevelopment effect estimate |

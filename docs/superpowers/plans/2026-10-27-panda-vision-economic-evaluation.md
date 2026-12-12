@@ -2,7 +2,7 @@
 
 > **For agentic workers:** REQUIRED SUB-SKILL: Use superpowers:executing-plans to implement this plan task-by-task.
 
-**Goal:** Deliver a reproducible decision model, PSA, CHHHS memo and CHHHS presentation for Panda Vision.
+**Goal:** Deliver a reproducible decision model, PSA, district service memo and district service presentation for Panda Vision.
 
 **Architecture:** A Python annual-cohort decision model supplies reviewed outputs to an artifact_tool workbook and two template-based executive artifacts. All assumptions are classified and source-linked.
 
@@ -32,11 +32,11 @@ Create `src/panda_model.py` and `tests/test_model.py`; test deterministic costs,
 ### Task 2: Workbook
 Create `scripts/build_workbook.py` and export `outputs/Panda_Vision_economic_model_v1.xlsx` with inputs, formulas, scenarios, PSA, IHACPA, equipment, clinical extension and sources.
 
-### Task 3: CHHHS briefing note
+### Task 3: district service briefing note
 Create `scripts/build_memo.py`, populate the supplied template and render/verify the document.
 
-### Task 4: CHHHS presentation
-Create `scripts/build_slides.js`, use supplied CHHHS backgrounds, native charts and overlap/out-of-bounds checks, then render/verify the deck.
+### Task 4: district service presentation
+Create `scripts/build_slides.js`, use supplied district service backgrounds, native charts and overlap/out-of-bounds checks, then render/verify the deck.
 
 ### Task 5: Verification and conductor status
 Run tests, scan workbook formula errors, render documents and slides, update track status and package the source-controlled project.

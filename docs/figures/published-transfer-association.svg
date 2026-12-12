@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="284" viewBox="0 0 960 284" role="img" aria-labelledby="title desc">
+<title id="title">Reported adjusted odds ratio for transfer within 24 hours</title>
+<desc id="desc">The reported observational odds ratio is 0.48, with 95% confidence interval 0.26 to 0.90. The vertical reference line indicates an odds ratio of one.</desc>
+<rect width="960" height="284" rx="12" fill="#f7fafb"/>
+<g font-family="system-ui, sans-serif" fill="#173647"><text x="30" y="36" font-size="24" font-weight="700">Published transfer association</text><text x="30" y="64" font-size="16">Adjusted odds ratio 0.48 (95% CI 0.26–0.90) · transfer within 24 hours</text>
+<line x1="672.5" x2="672.5" y1="85" y2="183" stroke="#7b8992" stroke-width="2" stroke-dasharray="6 5"/>
+<line x1="298.39" x2="643.24" y1="124" y2="124" stroke="#247d83" stroke-width="5"/><line x1="298.39" x2="298.39" y1="115" y2="133" stroke="#247d83" stroke-width="2"/><line x1="643.24" x2="643.24" y1="115" y2="133" stroke="#247d83" stroke-width="2"/><circle cx="468.66" cy="124" r="9" fill="#247d83"/>
+<line x1="95" x2="865" y1="183" y2="183" stroke="#7b8992" stroke-width="1.5"/>
+<line x1="95" x2="95" y1="183" y2="190" stroke="#7b8992"/><text x="95" y="211" font-size="14" text-anchor="middle">0.125</text>
+<line x1="287.5" x2="287.5" y1="183" y2="190" stroke="#7b8992"/><text x="287.5" y="211" font-size="14" text-anchor="middle">0.25</text>
+<line x1="480" x2="480" y1="183" y2="190" stroke="#7b8992"/><text x="480" y="211" font-size="14" text-anchor="middle">0.5</text>
+<line x1="672.5" x2="672.5" y1="183" y2="190" stroke="#7b8992"/><text x="672.5" y="211" font-size="14" text-anchor="middle">1</text>
+<line x1="865" x2="865" y1="183" y2="190" stroke="#7b8992"/><text x="865" y="211" font-size="14" text-anchor="middle">2</text>
+<text x="95" y="236" font-size="14">Lower transfer odds</text><text x="865" y="236" font-size="14" text-anchor="end">Higher transfer odds</text><text x="30" y="267" font-size="14">Haynes et al. (2020); observational association, not established causal benefit. Logarithmic axis.</text></g>
+</svg>

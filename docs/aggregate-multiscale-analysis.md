@@ -39,7 +39,7 @@ babies, episodes, contacts, transfers and legs as distinct units. Do not sum ove
 portfolios or label a payer perspective as a wider population estimate.
 
 The [23 November results](aggregate-results-20261123.md) provide the executed
-20,000-draw example and show which assumptions change the CHHHS decision.
+20,000-draw example and show which assumptions change the district service decision.
 
 ## Reuse decisions
 
@@ -60,7 +60,7 @@ cost-only EVPI, regret and tie-aware policy selection in this increment.
 
 Add data when it changes the eligible population, current comparator, a material cost
 or effect, or the policy preferred under uncertainty. Public perinatal/RSQ inputs are
-the starting point. CHHHS aggregate counts may refine demand, routes, mode mix or
+the starting point. district service aggregate counts may refine demand, routes, mode mix or
 costs; record their definition, period, missingness and permitted use. Query existing
 private material for a named uncertainty rather than building a broad new collection.
 Actual tariffs, charged units and fixed/variable payment terms refine the existing

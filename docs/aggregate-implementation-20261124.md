@@ -16,7 +16,7 @@ repair is committed to [private PR #4](https://github.com/edithatogo/neocam/pull
 at `48b47c544b5e1a692543989be090cabdbf3ab223`. No check or protection is weakened.
 The aggregate branch incorporates this parent repair with its own changes.
 
-The private editorial update supplies a versioned CHHHS decision brief,
+The private editorial update supplies a versioned district service decision brief,
 manuscript-ready methods/results/interpretation, supplementary tables and a
 source-cell trace from the existing sealed aggregate release. It preserves the
 author-edited manuscript and retained Word originals. Full incorporation into the
@@ -42,7 +42,7 @@ contacts still require an observed or explicitly assumed conversion. The existin
 | [Private #15](https://github.com/edithatogo/neocam/issues/15) | Versioned editorial and decision packet with verified result cells and checked document renders. | Integrate the packet with the preserved author manuscript, figures, protocol and journal checklist; then qualify the complete submission packet. |
 | [Public #12](https://github.com/edithatogo/neocam-code/issues/12) | Weipa/Cooktown mapping, existing helper reuse and explicit comparator/denominator boundaries. | Actual equipment cost class and eligible consultation aggregates; source-backed network/country calibration. Other reported estimates remain inactive until their native estimands and cohort dependence are mapped. |
 
-Missing local data do not prevent the delivered conditional analysis. CHHHS has a
+Missing local data do not prevent the delivered conditional analysis. district service has a
 decision model and targeted refinement path; regional/state scenarios support
 planning; national/international examples support explicit transferability analysis.
 The latter remain illustrative and must not be presented as calibrated national totals.

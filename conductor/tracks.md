@@ -28,7 +28,7 @@ The [track plan](tracks/aggregate-multiscale-update/plan.md) and
 completed private-first implementation, current results and public promotion.
 Public PR-scope checks passed at the recorded release snapshot. Follow-ups are
 [private execution](https://github.com/edithatogo/neocam/issues/13),
-[CHHHS/fiscal aggregates](https://github.com/edithatogo/neocam/issues/14),
+[district service/fiscal aggregates](https://github.com/edithatogo/neocam/issues/14),
 [manuscript/briefs](https://github.com/edithatogo/neocam/issues/15) and
 [wider calibration](https://github.com/edithatogo/neocam-code/issues/12).
 Unit-level data are optional. Public PR #11 is now merged; the private type defect is repaired, but private hosted delivery remains blocked. The versioned editorial packet and remaining issues are reconciled in the [24 November record](../docs/aggregate-implementation-20261124.md). Full release acceptance retains its own evidence.
@@ -81,3 +81,7 @@ Terminal local evidence is in `verification/v13/manuscript-preparation/terminal-
 ## Public-safe consolidation — 6 November 2026
 
 The scoped [public-safe port](../docs/public-safe-consolidation.md) preserves existing analysis code and adds a native security regression control. Protected PR delivery remains pending. Manuscript, original history, evidence and Word edits stay private. The fiscal allocation track remains open.
+
+## Executive-facing research documentation — 4 December 2026
+
+[Documentation reconciliation](../docs/executive-documentation-reconciliation.md) records the private-first authoring, shared assets, public presentation and exact-source checks required for delivery. No model inputs, calculation outputs or clinical/fiscal validation status change. The executive presentation uses the already-published November analysis; historical evidence and source identities remain separately traceable.
