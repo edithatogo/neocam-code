@@ -1,7 +1,7 @@
 # Panda Vision economic evaluation design
 
 ## Intent
-Build a decision-useful, model-based economic evaluation of the existing three-site Panda Vision pilot for CHHHS, Queensland and national investment decisions. The evaluation must use existing information and current estimates, not wait for prospective data.
+Build a decision-useful, model-based economic evaluation of the existing three-site Panda Vision pilot for district service, Queensland and national investment decisions. The evaluation must use existing information and current estimates, not wait for prospective data.
 
 ## Goals
 - Compare video-supported neonatal consultation with telephone-supported consultation; consultation occurs in both arms.
@@ -9,7 +9,7 @@ Build a decision-useful, model-based economic evaluation of the existing three-s
 - Include an exploratory survival-with-major-morbidity pathway rather than assuming every survival gain is cost-saving.
 - Estimate organisational, health-system and societal consequences.
 - Test all material assumptions through scenarios and probabilistic sensitivity analysis.
-- Produce one source-controlled model, CHHHS briefing note and CHHHS presentation.
+- Produce one source-controlled model, district service briefing note and district service presentation.
 
 ## Non-goals
 - Claim local causal effectiveness from 4-5 Atherton episodes.
@@ -35,6 +35,6 @@ Annual cohort decision tree, with 30-45 consultations across three sites. Usual-
 
 ## Outputs
 - Editable Excel workbook with input provenance, deterministic scenarios, PSA, IHACPA benchmarks, equipment options, clinical extension and evidence register.
-- CHHHS briefing note on the supplied template.
-- CHHHS PowerPoint using supplied visual assets and palette.
+- district service briefing note on the supplied template.
+- district service PowerPoint using supplied visual assets and palette.
 - Conductor context, track status and Git history.

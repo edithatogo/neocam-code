@@ -7,12 +7,12 @@ based on main fb2a085. No native objects.
 - [x] Map the retained policies to resource users and identify unknown budget holders.
 - [x] Check coverage against the retained assignments, PSA and rankings.
 - [x] Record which perspective results can be reported.
-- [x] Quantify retrieval payer sensitivity, with CHHHS as the assumed default. Actual billing arrangements remain unknown.
+- [x] Quantify retrieval payer sensitivity, with district service as the assumed default. Actual billing arrangements remain unknown.
 - [~] Resolve fiscal incidence before extending mixed-policy value of perspective. Obtain site-to-budget-holder and asset funding records, the hub service agreement, retrieval billing and destination routing/payment records, and the applicable family subsidy and government funding arrangements for the model period.
 
 See the [allocation and reporting decision](../../../docs/mixed-policy-fiscal-allocation.md).
 
-The same chat owns the follow-on scenario analysis on codex/chhhs-perspective-scenarios in the same worktree, from main 62d8b7f. The CHHHS analysis covers six perspectives, individual sites, joint fiscal assumptions and cash timing. The evidence task remains open.
+The same chat owns the follow-on scenario analysis on codex/chhhs-perspective-scenarios in the same worktree, from main 62d8b7f. The district service analysis covers six perspectives, individual sites, joint fiscal assumptions and cash timing. The evidence task remains open.
 
 
 ### Current bounded ownership — 3 November 2026
@@ -52,3 +52,13 @@ custodian functions. No messages or record requests were sent. Numerical inputs
 remain frozen. Full local assurance for this evidence update is to be retained
 under `verification/v21/`; a running or failed run is not acceptance. Fiscal track
 open, archive ineligible, four independent reviews pending.
+
+## Aggregate-update cross-reference — 23 November 2026
+
+[neocam #14](https://github.com/edithatogo/neocam/issues/14) records the targeted
+aggregate/fiscal evidence return and its decision-based acceptance criteria.
+This track and its existing owner remain active; the aggregate implementation
+round is closed for now. Earlier dated human-review statements are historical.
+The 5 November owner-authorised agent-advice policy governs current advisory
+work and does not assert returned human attestations. See the
+[closeout index](../../../docs/aggregate-closeout-20261123.md).
