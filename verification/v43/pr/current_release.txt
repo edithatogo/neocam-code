@@ -1,0 +1,9 @@
+{
+  "reports": [
+    {
+      "scope": "outputs/aggregate-20261123-release",
+      "errors": []
+    }
+  ],
+  "errors": []
+}

@@ -1,0 +1,62 @@
+{
+  "advisory_findings": 205,
+  "advisory_findings_by_severity": {
+    "INFO": 203,
+    "WARNING": 2
+  },
+  "compatibility_transforms": [
+    {
+      "derived_git_blob_sha1": "2b44d5e6a9d1db67b7613e726966ad8b9a0dbc05",
+      "derived_sha256": "1af468e26295af00a2d736207de6550d972f9c031471832772e67cc713f71b5e",
+      "name": "python-wildcard-call-selector",
+      "original_git_blob_sha1": "aa774d89ce7d7419d8970148fc6b1c47eecbc215",
+      "original_sha256": "c78b58400f82dfb4b16f6d84549d0a587fc7ee00323159fdbee87e7991deb045",
+      "rule_id": "python_exec_rule-linux-command-wildcard-injection"
+    }
+  ],
+  "compiled_rules_sha256": "5e904895b44484f2b6f3dd52f2a3a7b41510169582ec01f824727c9fdb5da552",
+  "configuration_sha256": "01b623c26651f9884a315bd8fdf3e7456e7a831a8c2a6cfee1d622a84ef62636",
+  "limits": [
+    "This receipt covers Python source only; other languages require their own qualified pass.",
+    "The recorded selector normalization changes temporary rule bytes; the original bundle is preserved.",
+    "Loaded rule identities and complete targets do not establish per-rule semantic detection coverage.",
+    "Findings remain advisory and require separate review; this receipt does not assert vulnerability absence.",
+    "Existing native controls, Bandit and exact-source adjudication retain their separate acceptance gates."
+  ],
+  "manifest_sha256": "a004b78f0f7cbe4594fdfeed85e6238e5fb3b405a9d7df4b71e42f2db0ea532b",
+  "mode": "supplemental-advisory",
+  "native_engine_sha256": "76aedaf02c5757fea4e6a0b257cb8e79cd9d04589b2b8fb9c808b2a77ad046bf",
+  "profile": "python",
+  "projection": {
+    "contract": "The existing AST-checked lazy-import, simple-alias, unbounded-generic and exception-tuple projection retains statements and expressions. Bounds, defaults and generic aliases fail closed. This establishes the declared normalized AST contract, not deferred evaluation equivalence.",
+    "files_with_syntax_edits": 33,
+    "syntax_edits": 59
+  },
+  "provider_pin": {
+    "bundle_path": "opengrep/qodana",
+    "repository": "edithatogo/repository-standards",
+    "revision": "4057d1a05f862b62abba308c4eced9e0018ac180"
+  },
+  "python": "3.15.1",
+  "qualification": "passed",
+  "raw_reports_retained": false,
+  "rule_ids_sha256": "ad43f0e8e2d882cbf055bf76bcd262117fd912ae299652912b0e8d8374918a10",
+  "rules_loaded": 68,
+  "scanner_errors": 0,
+  "schema_version": 1,
+  "source": {
+    "git_tree": "0ab2c1ac3db09fdee9204fc9f0d5b57e0bda57a0",
+    "repository": "qodana/opengrep-sast-rules",
+    "revision": "ef50bd41b9200455901676fa816c9597e5b3b3a0"
+  },
+  "source_inventory_sha256": "3d3fec515d1c74c008148bcc3f6eb2e138c35196a0d60ae6b15adc1932b515b4",
+  "source_unchanged": true,
+  "targets_scanned": 164,
+  "targets_selected": 164,
+  "telemetry": false,
+  "tool_versions": {
+    "bandit": "1.9.4",
+    "opengrep-core": "1.33.1",
+    "pyyaml": "6.0.3"
+  }
+}

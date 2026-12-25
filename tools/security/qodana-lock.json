@@ -1,0 +1,44 @@
+{
+  "schema_version": 1,
+  "provider": {
+    "repository": "edithatogo/repository-standards",
+    "revision": "4057d1a05f862b62abba308c4eced9e0018ac180",
+    "bundle_path": "opengrep/qodana"
+  },
+  "source": {
+    "repository": "qodana/opengrep-sast-rules",
+    "revision": "ef50bd41b9200455901676fa816c9597e5b3b3a0",
+    "git_tree": "0ab2c1ac3db09fdee9204fc9f0d5b57e0bda57a0"
+  },
+  "manifest_sha256": "a004b78f0f7cbe4594fdfeed85e6238e5fb3b405a9d7df4b71e42f2db0ea532b",
+  "python_rule_count": 68,
+  "rule_ids_sha256": "ad43f0e8e2d882cbf055bf76bcd262117fd912ae299652912b0e8d8374918a10",
+  "compiled_rules_sha256": "5e904895b44484f2b6f3dd52f2a3a7b41510169582ec01f824727c9fdb5da552",
+  "compiler": {
+    "package": "PyYAML",
+    "version": "6.0.3",
+    "ordering": "Ascending original manifest path",
+    "serialization": "yaml.safe_dump({'rules': rules}, sort_keys=False).encode('utf-8')"
+  },
+  "mode": "supplemental-advisory",
+  "scope": "All Git-tracked regular .py and .pyi files in this repository",
+  "use": "Acquire the pinned provider bundle at execution. Verify original rule and licence bytes, retain original IDs, and apply only the recorded hash-bound selector normalization before temporary compilation. Findings remain advisory; incomplete analysis fails.",
+  "compatibility_transforms": [
+    {
+      "name": "python-wildcard-call-selector",
+      "rule_id": "python_exec_rule-linux-command-wildcard-injection",
+      "path": "python/exec/rule-linux-command-wildcard-injection.yml",
+      "original_git_blob_sha1": "aa774d89ce7d7419d8970148fc6b1c47eecbc215",
+      "original_sha256": "c78b58400f82dfb4b16f6d84549d0a587fc7ee00323159fdbee87e7991deb045",
+      "before": "    patterns:\n      - pattern-either:\n          - pattern: |-\n              os.$X(\"$CMD\", ...)\n          - pattern: |-\n              subprocess.Popen(\"$CMD\", shell=True, ...)\n      - metavariable-regex:\n          metavariable: $CMD\n          regex: '(.*?)(\\*|\\?)'\n      - pattern-not-inside: |-\n          os.spawnvp(...)\n    metavariable-regex:\n      X: \"(system|popen|popen2|popen3|popen4)\"\n",
+      "after": "    patterns:\n      - pattern-either:\n          - patterns:\n              - pattern: |-\n                  os.$X(\"$CMD\", ...)\n              - metavariable-regex:\n                  metavariable: $X\n                  regex: \"(system|popen|popen2|popen3|popen4)\"\n          - pattern: |-\n              subprocess.Popen(\"$CMD\", shell=True, ...)\n      - metavariable-regex:\n          metavariable: $CMD\n          regex: '(.*?)(\\*|\\?)'\n      - pattern-not-inside: |-\n          os.spawnvp(...)\n",
+      "occurrences": 1,
+      "derived_git_blob_sha1": "2b44d5e6a9d1db67b7613e726966ad8b9a0dbc05",
+      "derived_sha256": "1af468e26295af00a2d736207de6550d972f9c031471832772e67cc713f71b5e",
+      "tested_engines": [
+        "1.33.1",
+        "2.0.0"
+      ]
+    }
+  ]
+}
