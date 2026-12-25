@@ -1,13 +1,13 @@
 {
-  "review": "Agent exact-source review; historical public review retained. Aggregate runner/test and complete UUID grammar/control delta reviewed without exemptions; no independent human review claimed.",
-  "date": "2026-11-23",
+  "review": "Agent exact-source software review; historical public review retained. Qodana helper, legacy wrapper extraction, assurance fingerprint and focused tests reviewed without exemptions. Two new low-confidence subprocess audit matches are structured test data and fixed read-only Git invocation; no medium/high-confidence security findings admitted. No independent human or clinical review claimed.",
+  "date": "2026-11-30",
   "source_sha256": {
     ".agents/skills/maintaining-lean-ci/scripts/__init__.py": "aff7817058e53e53d1287da0b3217c09b6f4ddf6c3650cf62092fa2643f981c5",
     ".agents/skills/maintaining-lean-ci/scripts/audit_evidence.py": "ed6f0e22415f0f30826296f4aebad6d0639585f3816bac989845fcb860d8684d",
     "quality/__init__.py": "265b73f6851f26e5176bfea496692c7e0353f5199627bd2a7887fc60d08126b0",
     "quality/analysis_checks.py": "97f42085b65515e6ebf35edb34178ace3701a7f78666229908d6f60704b8b166",
     "quality/artifacts.py": "e55f3258a6a56d84a5b0c24d3778505e789530f45bb269cc423f6b4f70eb80ca",
-    "quality/assurance.py": "2048e682fca424ba152d8de78257047fe80bee938d2eb13b1f9935b3137e909e",
+    "quality/assurance.py": "648380796a00e7135ff60585cd4e3cf2099339fd91ae1067436a64920a76f5d1",
     "quality/benchmark.py": "a39673d30087ec060c3ef9480ad1ae61e78984f48d97c0855d8115e6fbc558ec",
     "quality/bootstrap.py": "d41eee13df1986b037d9b328ccde4343bbbdd5acc6649c1329f181c3179903b6",
     "quality/checks.py": "0976d67860af4d2e5e3ea9627cccd304d6bf4e3c0cc210a4aa5cc33c1d35fae3",
@@ -114,6 +114,7 @@
     "tests/test_security_engine_archive.py": "748a52bc40c998c3ebb6a56c233c0897448b0b86ce963d5dec5d4545fac6ffe6",
     "tests/test_security_positive_controls.py": "dfb6e087407014fde24300392a7304a39114ca25788b50bb4f82165bf6e7d804",
     "tests/test_security_python_projection.py": "358405711e3ebb76b13b416ffd1c5bfde74fa83b0487cf32620b4983a4b54579",
+    "tests/test_security_qodana.py": "6de96ae188638ed88851d85b6dc36e192e61127ff46c775a50c5077ac7f53b9b",
     "tests/test_security_rule_integrity.py": "860eee7c89c2947b2e815253c7ef06881333f689a1b0ea5a903e38b51fe59f95",
     "tests/test_security_rule_inventory.py": "53b53fcfd2e6a6cb23116495a1305afa20ba785064be397f6f49a76921a2e72c",
     "tests/test_security_scanner_diagnostics.py": "98d7b31ba39d16bd657e7971cf967054a06c2255f881121db68bae17d670577a",
@@ -161,18 +162,19 @@
     "tests/test_v8_assurance.py": "ddd3d459193a9d672257d39f1388e78d8bb9a6d33dcc56e3a6f831486af77276",
     "tests/test_v9_contracts.py": "7b9472bb639d5ef246dcccf3a70b4ea1abcbbe50fae1c588d5ff336562a56bc3",
     "tests/test_word_heading_fonts.py": "e68c4ca481d67d0c817d36e89a7e9605c1efef2bc450365bf1a110e367511e71",
-    "tools/security/check.py": "d6aa0728bfcfddc0c6137d3aedc5fcf28d041a6d665e207ff874d6d634cc31f5",
+    "tools/security/check.py": "1cc8719a9137d8874486cfe0e6ea6d723352e14ccaada387454a8c22eeb1f286",
     "tools/security/install_engine.py": "9e6f65f4ac4b620e4cfd27c5c3173e5382446836bdc411cfdca6e176adc5cb58",
-    "tools/security/prepare_rules.py": "846fc7801ae9c8d5f1b1aedf2b2211f58d37793f468b89e15ed7918920660c3e"
+    "tools/security/prepare_rules.py": "846fc7801ae9c8d5f1b1aedf2b2211f58d37793f468b89e15ed7918920660c3e",
+    "tools/security/qodana.py": "8bea718505c90583e44e766dec14380cf8fe8d1b80b105f738228be212fe1347"
   },
   "policy": "All rules execute. New findings and changes to reviewed source bytes fail. Medium/high-confidence security findings cannot be adjudicated by this inventory. No scanner suppression comments are honoured.",
   "findings": [
     {
       "rule": "python.lang.security.audit.dangerous-subprocess-use-audit.dangerous-subprocess-use-audit",
       "path": "quality/assurance.py",
-      "start": 122,
-      "end": 132,
-      "source_sha256": "2048e682fca424ba152d8de78257047fe80bee938d2eb13b1f9935b3137e909e",
+      "start": 124,
+      "end": 134,
+      "source_sha256": "648380796a00e7135ff60585cd4e3cf2099339fd91ae1067436a64920a76f5d1",
       "disposition": "reviewed_false_positive_or_style_suggestion",
       "reason": "Reviewed argument-list subprocess execution with shell disabled. Executables and plans originate from the fixed assurance/build/test commands or the scanner module allowlist. No shell-string execution is present in these exact reviewed source bytes."
     },
@@ -1474,6 +1476,24 @@
     },
     {
       "rule": "python.lang.security.audit.dangerous-subprocess-use-audit.dangerous-subprocess-use-audit",
+      "path": "tests/test_privacy_scan.py",
+      "start": 117,
+      "end": 119,
+      "source_sha256": "5746c4bfef6cb453fe4ba8b2e29c30d2cebf194fde9b3132ae04e269af5e58b6",
+      "disposition": "reviewed_false_positive_or_style_suggestion",
+      "reason": "The test resolves the qualified Git executable, passes only fixed ls-files and -z arguments with a controlled repository cwd, and uses the default disabled shell. No shell string or untrusted command argument is present. This inventory oracle requires every tracked file to be accounted for by the privacy scan."
+    },
+    {
+      "rule": "python.lang.security.audit.dangerous-subprocess-use-audit.dangerous-subprocess-use-audit",
+      "path": "tests/test_security_qodana.py",
+      "start": 479,
+      "end": 484,
+      "source_sha256": "6de96ae188638ed88851d85b6dc36e192e61127ff46c775a50c5077ac7f53b9b",
+      "disposition": "reviewed_false_positive_or_style_suggestion",
+      "reason": "This test constructs a subprocess.CompletedProcess data object with fixed JSON and an ignored-field warning. subprocess.run is replaced by this stub; the object construction executes no child process. The control requires the real diagnostic gate to reject otherwise complete JSON."
+    },
+    {
+      "rule": "python.lang.security.audit.dangerous-subprocess-use-audit.dangerous-subprocess-use-audit",
       "path": "tests/test_v10_reconciliation.py",
       "start": 28,
       "end": 33,
@@ -1556,47 +1576,47 @@
     {
       "rule": "python.lang.security.audit.dangerous-subprocess-use-audit.dangerous-subprocess-use-audit",
       "path": "tools/security/check.py",
-      "start": 86,
-      "end": 86,
-      "source_sha256": "d6aa0728bfcfddc0c6137d3aedc5fcf28d041a6d665e207ff874d6d634cc31f5",
+      "start": 93,
+      "end": 93,
+      "source_sha256": "1cc8719a9137d8874486cfe0e6ea6d723352e14ccaada387454a8c22eeb1f286",
       "disposition": "reviewed_false_positive_or_style_suggestion",
       "reason": "Reviewed argument-list subprocess execution with shell disabled. Executables and plans originate from the fixed assurance/build/test commands or the scanner module allowlist. No shell-string execution is present in these exact reviewed source bytes."
     },
     {
       "rule": "python.lang.maintainability.is-function-without-parentheses.is-function-without-parentheses",
       "path": "tools/security/check.py",
-      "start": 198,
-      "end": 198,
-      "source_sha256": "d6aa0728bfcfddc0c6137d3aedc5fcf28d041a6d665e207ff874d6d634cc31f5",
+      "start": 205,
+      "end": 205,
+      "source_sha256": "1cc8719a9137d8874486cfe0e6ea6d723352e14ccaada387454a8c22eeb1f286",
       "disposition": "reviewed_false_positive_or_style_suggestion",
-      "reason": "The reported expressions test values returned by isinstance or compare decoded AST/source structures. These exact statements do not use a function object as a boolean."
+      "reason": "These exact lines read and assign the Python AST node is_lazy attribute; they do not test a function object. The original AST-checked projection and unsupported-syntax rejection remain unchanged."
     },
     {
       "rule": "python.lang.maintainability.is-function-without-parentheses.is-function-without-parentheses",
       "path": "tools/security/check.py",
-      "start": 204,
-      "end": 204,
-      "source_sha256": "d6aa0728bfcfddc0c6137d3aedc5fcf28d041a6d665e207ff874d6d634cc31f5",
+      "start": 211,
+      "end": 211,
+      "source_sha256": "1cc8719a9137d8874486cfe0e6ea6d723352e14ccaada387454a8c22eeb1f286",
       "disposition": "reviewed_false_positive_or_style_suggestion",
-      "reason": "The reported expressions test values returned by isinstance or compare decoded AST/source structures. These exact statements do not use a function object as a boolean."
+      "reason": "These exact lines read and assign the Python AST node is_lazy attribute; they do not test a function object. The original AST-checked projection and unsupported-syntax rejection remain unchanged."
     },
     {
       "rule": "python.lang.security.audit.dangerous-subprocess-use-audit.dangerous-subprocess-use-audit",
       "path": "tools/security/check.py",
-      "start": 471,
-      "end": 471,
-      "source_sha256": "d6aa0728bfcfddc0c6137d3aedc5fcf28d041a6d665e207ff874d6d634cc31f5",
+      "start": 493,
+      "end": 493,
+      "source_sha256": "1cc8719a9137d8874486cfe0e6ea6d723352e14ccaada387454a8c22eeb1f286",
       "disposition": "reviewed_false_positive_or_style_suggestion",
       "reason": "Reviewed argument-list subprocess execution with shell disabled. Executables and plans originate from the fixed assurance/build/test commands or the scanner module allowlist. No shell-string execution is present in these exact reviewed source bytes."
     },
     {
       "rule": "python.lang.security.audit.dangerous-subprocess-use-audit.dangerous-subprocess-use-audit",
-      "path": "tests/test_privacy_scan.py",
-      "start": 117,
-      "end": 119,
-      "source_sha256": "5746c4bfef6cb453fe4ba8b2e29c30d2cebf194fde9b3132ae04e269af5e58b6",
+      "path": "tools/security/qodana.py",
+      "start": 243,
+      "end": 245,
+      "source_sha256": "8bea718505c90583e44e766dec14380cf8fe8d1b80b105f738228be212fe1347",
       "disposition": "reviewed_false_positive_or_style_suggestion",
-      "reason": "The test resolves the qualified Git executable, passes only fixed ls-files and -z arguments with a controlled repository cwd, and uses the default disabled shell. No shell string or untrusted command argument is present. This inventory oracle requires every tracked file to be accounted for by the privacy scan."
+      "reason": "Resolved Git executable with fixed read-only --literal-pathspecs ls-files --cached arguments, a resolved repository cwd, timeout and no shell. Returned regular tracked paths are validated and source bytes are hashed; no source-derived command is constructed."
     }
   ]
 }
