@@ -66,3 +66,14 @@ not merge the spike into the model; if adopted, it is its own track with its own
 - [x] 1.5.e Record the outcome in progress.md and in v14-design.md.
 
 Review and measured decisions are in progress.md (2 November). Historical red evidence, per-plugin runs and unmeasured per-trial deltas remain explicitly open.
+
+## Static-analysis maintenance: requested Qodana revision, 30 November 2026
+
+Add the requested immutable Qodana rules as a separate advisory pass: the 68-rule
+Python profile reuses the existing checked native syntax projection, and the
+114-rule JavaScript profile covers the tracked slide builders. Preserve the
+blocking 378-rule native scan, Bandit, exact-source review and all scientific
+inputs and outputs. Bind the new helper and lock to the existing assurance
+fingerprint. Qualification, review and remaining gates are recorded under
+[verification/v43/qodana](../../../verification/v43/qodana/README.md); this bounded
+maintenance does not close or reopen the fiscal track or historical acceptance.

@@ -43,7 +43,7 @@
     "src/sensitivity.py": "f9eaa10141742ddf3a851c506eecc2043cdc82c846a82b4f5ecb554d91f9a889",
     "src/statewide.py": "6cd572dbbe67d82b37ca3710947e912db3770f30784604c23445b366149516b4",
     "src/strategies.py": "56df5a9e1b25d6b0c642671c765342457ef02a2bdd10b082a159c5cd4c8d13f1",
-    "uv.lock": "21ea8d3eae0c6d17bff8fa17ccec42eb42ed1bd77f92bb51550e07c49a371541"
+    "uv.lock": "3e8110b1eafbc3052afe982c05677f6482ccfd2ee7aefa842009ba8afe87cd0b"
   },
   "artifacts": {
     "budgets.csv": "765796d905b200f3b3ee2ef62b6729ab17cf3e4e2cf4cd5215ec6e1ae2349f3f",
@@ -56,5 +56,5 @@
   },
   "interpretation": "Byte/provenance check, not clinical or independent validation",
   "schema_version": 1,
-  "source_commit_at_generation": "6abe7be099a55531fc388221937dda583343cf03"
+  "source_commit_at_generation": "1f0b6061478abf245268a705a381b186910dfeb9"
 }
