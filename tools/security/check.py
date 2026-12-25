@@ -30,7 +30,7 @@ def verify_rule_bytes(rules: Path, expected: str) -> None:
         raise RuntimeError(message)
 
 
-def verify_toolchain(rules: Path) -> dict[str, str]:
+def verify_toolchain(rules: Path, *, expected_digest: str | None = None) -> dict[str, str]:
     """Check installed tool versions and the immutable internal-use rule set.
 
     Returns:
@@ -39,6 +39,11 @@ def verify_toolchain(rules: Path) -> dict[str, str]:
     Raises:
         RuntimeError: Installed packages or prohibited imports violate policy.
     """
+    if expected_digest is not None and (
+        not isinstance(expected_digest, str) or re.fullmatch(r"[0-9a-f]{64}", expected_digest) is None
+    ):
+        message = "A supplied security-rule digest must be a lowercase SHA-256 value"
+        raise RuntimeError(message)
     project = tomllib.loads(Path(__file__).with_name("pyproject.toml").read_text())
     versions = {}
     for specification in project["project"]["dependencies"]:
@@ -52,8 +57,10 @@ def verify_toolchain(rules: Path) -> dict[str, str]:
     ):
         message = "Prohibited dataframe or Python CLI dependencies are present in the security environment"
         raise RuntimeError(message)
-    lock = json.loads(Path(__file__).with_name("rules-lock.json").read_text())
-    verify_rule_bytes(rules, lock["compiled_rules_sha256"])
+    if expected_digest is None:
+        lock = json.loads(Path(__file__).with_name("rules-lock.json").read_text())
+        expected_digest = lock["compiled_rules_sha256"]
+    verify_rule_bytes(rules, expected_digest)
     versions["opengrep-core"] = json.loads(Path(__file__).with_name("engine-lock.json").read_text())["version"]
     _ = engine_path()
     return versions
@@ -230,8 +237,8 @@ def verify_rule_inventory(rules: list[str], *, skipped: bool, expected_count: in
         raise RuntimeError(message)
 
 
-def semgrep(rules: Path, targets: list[str], report: Path) -> dict:
-    """Run all pinned rules, with telemetry and suppression comments disabled.
+def projected_scan(rules: Path, targets: list[str], report: Path, *, expected_count: int, expected_digest: str) -> dict:
+    """Run a qualified inventory through the existing checked source projection.
 
     Returns:
         dict: The complete scanner report.
@@ -280,12 +287,11 @@ def semgrep(rules: Path, targets: list[str], report: Path) -> dict:
             ],
             report,
         )
-        lock = json.loads(Path(__file__).with_name("rules-lock.json").read_text())
         verify_rule_inventory(
             [item[0] for item in data["rules_by_engine"]],
             skipped=bool(data["skipped_rules"]) or any(item[1] != "OSS" for item in data["rules_by_engine"]),
-            expected_count=lock["python_rule_count"],
-            expected_digest=lock["rule_ids_sha256"],
+            expected_count=expected_count,
+            expected_digest=expected_digest,
         )
         scanned = set(data["paths"]["scanned"])
         if scanned != set(translated):
@@ -297,6 +303,22 @@ def semgrep(rules: Path, targets: list[str], report: Path) -> dict:
         data["source_projection"] = projection
         report.write_text(json.dumps(data, indent=2) + "\n", encoding="utf-8")
         return data
+
+
+def semgrep(rules: Path, targets: list[str], report: Path) -> dict:
+    """Run the original locked inventory without changing its public interface.
+
+    Returns:
+        dict: The complete legacy scanner report.
+    """
+    lock = json.loads(Path(__file__).with_name("rules-lock.json").read_text())
+    return projected_scan(
+        rules,
+        targets,
+        report,
+        expected_count=lock["python_rule_count"],
+        expected_digest=lock["rule_ids_sha256"],
+    )
 
 
 def bandit(targets: list[str], report: Path) -> dict:
