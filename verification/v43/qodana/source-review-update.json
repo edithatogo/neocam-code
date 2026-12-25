@@ -1,0 +1,43 @@
+{
+  "scope": "exact-source update for the unchanged blocking native scanner",
+  "previous_files": 162,
+  "current_files": 164,
+  "previous_findings": 159,
+  "current_reviewed_findings": 161,
+  "changed_source_sha256": {
+    "quality/assurance.py": "648380796a00e7135ff60585cd4e3cf2099339fd91ae1067436a64920a76f5d1",
+    "tests/test_security_qodana.py": "6de96ae188638ed88851d85b6dc36e192e61127ff46c775a50c5077ac7f53b9b",
+    "tools/security/check.py": "1cc8719a9137d8874486cfe0e6ea6d723352e14ccaada387454a8c22eeb1f286",
+    "tools/security/qodana.py": "8bea718505c90583e44e766dec14380cf8fe8d1b80b105f738228be212fe1347"
+  },
+  "new_adjudications": [
+    {
+      "rule": "python.lang.security.audit.dangerous-subprocess-use-audit.dangerous-subprocess-use-audit",
+      "path": "tools/security/qodana.py",
+      "start": 243,
+      "end": 245,
+      "source_sha256": "8bea718505c90583e44e766dec14380cf8fe8d1b80b105f738228be212fe1347",
+      "disposition": "reviewed_false_positive_or_style_suggestion",
+      "reason": "Resolved Git executable with fixed read-only --literal-pathspecs ls-files --cached arguments, a resolved repository cwd, timeout and no shell. Returned regular tracked paths are validated and source bytes are hashed; no source-derived command is constructed."
+    },
+    {
+      "rule": "python.lang.security.audit.dangerous-subprocess-use-audit.dangerous-subprocess-use-audit",
+      "path": "tests/test_security_qodana.py",
+      "start": 479,
+      "end": 484,
+      "source_sha256": "6de96ae188638ed88851d85b6dc36e192e61127ff46c775a50c5077ac7f53b9b",
+      "disposition": "reviewed_false_positive_or_style_suggestion",
+      "reason": "This test constructs a subprocess.CompletedProcess data object with fixed JSON and an ignored-field warning. subprocess.run is replaced by this stub; the object construction executes no child process. The control requires the real diagnostic gate to reject otherwise complete JSON."
+    }
+  ],
+  "medium_high_confidence_security_admissions": 0,
+  "bandit_low_count": 1439,
+  "bandit_medium_high_count": 0,
+  "policy_unchanged": true,
+  "qodana_advisories_added_to_legacy_inventory": false,
+  "raw_report_sha256": {
+    "semgrep.json": "577974047dc076f61e55238c41624d8d5c9011e021292e3f308afd9cd0ca8644",
+    "bandit.json": "db72999fc8ed5769d05a45a228d07a0d4bf9f004b1b2f1239b1390b9b3a23eb9"
+  },
+  "review_kind": "same-assistant software review, not independent human or clinical approval"
+}
