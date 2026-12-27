@@ -12,8 +12,8 @@ on:
     - cron: '23 3 * * *'
 
 permissions:
-  contents: read
-  pull-requests: read  # Read PR mergeability without changing the PR.
+  contents: read # Read the target branch revision for the comparison.
+  pull-requests: read # Check open pull requests for merge conflicts.
 
 concurrency:
   group: merge-conflict-reconciliation
