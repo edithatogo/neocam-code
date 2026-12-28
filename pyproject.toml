@@ -17,27 +17,27 @@ reporting = ["python-docx==1.2.0", "python-pptx==1.0.2", "reportlab==5.1.0", "ma
 research = ["scipy==1.18.1", "scikit-learn==1.9.1"]
 
 [dependency-groups]
-test = ["pytest==9.2.0", "coverage==7.17.0"]
+test = ["pytest==9.2.0", "coverage==7.18.0"]
 assurance = [
   {include-group = "test"},
-  "ruff==0.17.3",
+  "ruff==0.17.8",
   "ty==0.0.95",
-  "basedpyright==1.40.2",
-  "hypothesis==6.170.14",
-  "pytest-gremlins==1.13.1",
+  "basedpyright==1.40.3",
+  "hypothesis==6.178.0",
+  "pytest-gremlins==1.18.0",
   "scalene==2.4.0",
   "pip-audit==2.10.1",
-  "uv==0.13.6",
-  "prek==0.5.9",
-  "zizmor==1.31.1",
+  "uv==0.14.0",
+  "prek==0.6.2",
+  "zizmor==1.33.1",
   "pytest-socket==0.8.1",
   "pydantic==2.14.2",
   "pytest-timeout==2.4.0",
-  "pytest-randomly==5.0.0",
+  "pytest-randomly==5.1.0",
   "time-machine==3.6.0",
 ]
 
-feedback = ["pytest-testmon==2.2.0", "pytest-xdist==3.8.0"]
+feedback = ["pytest-testmon==2.4.2", "pytest-xdist==3.9.0"]
 
 [tool.uv]
 package = false
