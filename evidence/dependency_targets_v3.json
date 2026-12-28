@@ -25,44 +25,44 @@
     },
     {
       "name": "coverage",
-      "target_version": "7.17.0",
-      "source": "https://pypi.org/project/coverage/7.17.0/",
-      "checked_on": "2026-10-30",
+      "target_version": "7.18.0",
+      "source": "https://pypi.org/project/coverage/7.18.0/",
+      "checked_on": "2026-12-28",
       "installation": "not certified; see execution receipt"
     },
     {
       "name": "ruff",
-      "target_version": "0.17.3",
-      "source": "https://pypi.org/project/ruff/0.17.3/",
-      "checked_on": "2026-10-30",
+      "target_version": "0.17.8",
+      "source": "https://pypi.org/project/ruff/0.17.8/",
+      "checked_on": "2026-12-28",
       "installation": "not certified; see execution receipt"
     },
     {
       "name": "ty",
-      "target_version": "0.0.95",
-      "source": "https://pypi.org/project/ty/0.0.95/",
-      "checked_on": "2026-10-30",
+      "target_version": "0.0.115",
+      "source": "https://pypi.org/project/ty/0.0.115/",
+      "checked_on": "2026-12-28",
       "installation": "not certified; see execution receipt"
     },
     {
       "name": "basedpyright",
-      "target_version": "1.40.2",
-      "source": "https://pypi.org/project/basedpyright/1.40.2/",
-      "checked_on": "2026-10-30",
+      "target_version": "1.40.3",
+      "source": "https://pypi.org/project/basedpyright/1.40.3/",
+      "checked_on": "2026-12-28",
       "installation": "not certified; see execution receipt"
     },
     {
       "name": "hypothesis",
-      "target_version": "6.170.14",
-      "source": "https://pypi.org/project/hypothesis/6.170.14/",
-      "checked_on": "2026-10-30",
+      "target_version": "6.178.0",
+      "source": "https://pypi.org/project/hypothesis/6.178.0/",
+      "checked_on": "2026-12-28",
       "installation": "not certified; see execution receipt"
     },
     {
       "name": "pytest-gremlins",
-      "target_version": "1.13.1",
-      "source": "https://pypi.org/project/pytest-gremlins/1.13.1/",
-      "checked_on": "2026-10-30",
+      "target_version": "1.18.0",
+      "source": "https://pypi.org/project/pytest-gremlins/1.18.0/",
+      "checked_on": "2026-12-28",
       "installation": "not certified; see execution receipt"
     },
     {
@@ -81,9 +81,9 @@
     },
     {
       "name": "uv",
-      "target_version": "0.13.6",
-      "source": "https://pypi.org/project/uv/0.13.6/",
-      "checked_on": "2026-10-30",
+      "target_version": "0.14.0",
+      "source": "https://pypi.org/project/uv/0.14.0/",
+      "checked_on": "2026-12-28",
       "installation": "not certified; see execution receipt"
     },
     {
@@ -102,9 +102,9 @@
     },
     {
       "name": "pytest-randomly",
-      "target_version": "5.0.0",
-      "source": "https://pypi.org/project/pytest-randomly/5.0.0/",
-      "checked_on": "2026-10-31",
+      "target_version": "5.1.0",
+      "source": "https://pypi.org/project/pytest-randomly/5.1.0/",
+      "checked_on": "2026-12-28",
       "installation": "not certified; see execution receipt"
     },
     {

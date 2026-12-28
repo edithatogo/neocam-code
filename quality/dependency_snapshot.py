@@ -101,7 +101,7 @@ def build_snapshot(lock: bytes, export: bytes, *, sha: str, ref: str, job: str) 
         "job": {"id": job, "correlator": "neocam-local-uv-lock-all-groups-extras"},
         "detector": {
             "name": "uv-lock-local",
-            "version": "0.13.6",
+            "version": "0.14.0",
             "url": "https://github.com/astral-sh/uv",
         },
         "scanned": datetime.now(UTC).isoformat(),

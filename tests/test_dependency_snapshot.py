@@ -49,7 +49,7 @@ def test_preserves_shared_runtime_dependency_and_development_scope() -> None:
     assert snapshot["job"] == {"id": "1", "correlator": "neocam-local-uv-lock-all-groups-extras"}
     assert snapshot["detector"] == {
         "name": "uv-lock-local",
-        "version": "0.13.6",
+        "version": "0.14.0",
         "url": "https://github.com/astral-sh/uv",
     }
     assert snapshot["manifests"] == {
