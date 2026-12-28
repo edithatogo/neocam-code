@@ -1,0 +1,54 @@
+name: Public aggregate dependency replay
+on:
+  push:
+    branches: ['ci/public-parity-22-e26f440-a']
+permissions:
+  contents: read
+jobs:
+  compare:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          ref: e26f440fe27b82f5e0a4a2561488f7dd942ae1b5
+          persist-credentials: false
+      - uses: astral-sh/setup-uv@68559e99cc807c1eb7e9238fd43a15bba460eec2
+        with:
+          version: '0.13.6'
+          python-version: '3.15.1'
+          enable-cache: 'false'
+      - name: Replay the public analysis and compare every output before verifying the current release
+        run: |
+          test "$(git rev-parse HEAD)" = "e26f440fe27b82f5e0a4a2561488f7dd942ae1b5"
+          uv lock --check
+          uv sync --frozen --group assurance --extra tabular --extra research --extra reporting
+          uv pip check --python .venv/bin/python
+          .venv/bin/python -m scripts.analyse_aggregate --config config/aggregate-analysis.json --output outputs/aggregate-replay-ci
+          .venv/bin/python - <<'PY'
+          from pathlib import Path
+          import json, sys
+          from scripts.information_provenance import verify_result
+          from quality import artifacts
+          assert sys.version_info[:3] == (3, 15, 1) and __debug__
+          root = Path.cwd()
+          original = root / 'outputs/aggregate-20261123-release'
+          fresh = root / 'outputs/aggregate-replay-ci'
+          verify_result(fresh)
+          load = lambda path: json.loads(path.read_bytes())
+          report = load(original / 'release_manifest.json')
+          new = load(fresh / 'manifest.json')
+          old = load(original / 'manifest.json')
+          assert load(root / 'config/aggregate-analysis.json')['draws'] == 20000
+          assert len(new['artifacts']) == 6
+          assert new['artifacts'] == old['artifacts']
+          assert new['provenance']['versions'] == old['provenance']['versions']
+          assert artifacts.output_inventory(original) == report['artifacts']
+          assert artifacts.calculation_inputs(root) == dict(report['analysis_inputs'], **{'uv.lock': artifacts.digest_file(root / 'uv.lock')})
+          print('Verified all six outputs, all retained artifacts and unchanged model inputs')
+          checked = artifacts.seal(root, original)
+          assert checked['source_commit_at_generation'] == 'e26f440fe27b82f5e0a4a2561488f7dd942ae1b5'
+          assert not artifacts.verify(root, original)
+          PY
+          git hash-object outputs/aggregate-20261123-release/release_manifest.json
+          sha256sum outputs/aggregate-20261123-release/release_manifest.json
