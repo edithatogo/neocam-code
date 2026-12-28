@@ -20,7 +20,7 @@ research = ["scipy==1.18.1", "scikit-learn==1.9.1"]
 test = ["pytest==9.2.0", "coverage==7.18.0"]
 assurance = [
   {include-group = "test"},
-  "ruff==0.17.8",
+  "ruff==0.17.3",
   "ty==0.0.115",
   "basedpyright==1.40.3",
   "hypothesis==6.178.0",
@@ -102,7 +102,7 @@ fail_under = 90
 precision = 2
 
 [tool.ruff]
-required-version = "==0.17.8"
+required-version = "==0.17.3"
 target-version = "py315"
 line-length = 120
 preview = true
