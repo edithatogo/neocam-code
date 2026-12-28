@@ -69,4 +69,4 @@ def test_feedback_plugins_are_not_runtime_dependencies() -> None:
     cfg = tomllib.loads((ROOT / "pyproject.toml").read_text())
     assert cfg["project"]["dependencies"] == ["numpy==2.5.4", "voiage==3.1.0"]
     feedback = cast("list[str]", cfg["dependency-groups"]["feedback"])
-    assert {"pytest-testmon==2.2.0", "pytest-xdist==3.8.0"} <= set(feedback)
+    assert {"pytest-testmon==2.4.2", "pytest-xdist==3.9.0"} <= set(feedback)
