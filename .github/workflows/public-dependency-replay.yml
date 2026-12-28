@@ -1,0 +1,77 @@
+name: Public aggregate dependency replay
+on:
+  push:
+    branches: ['ci/public-parity-23-d9ebcde-b']
+permissions:
+  contents: read
+jobs:
+  compare:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          fetch-depth: 0
+          ref: d9ebcde19af6f1ebafa45bc7abfd8001361e4732
+          persist-credentials: false
+      - uses: astral-sh/setup-uv@68559e99cc807c1eb7e9238fd43a15bba460eec2
+        with:
+          version: '0.14.0'
+          python-version: '3.15.1'
+          enable-cache: 'false'
+      - name: Replay the public analysis and compare every output before verifying the current release
+        run: |
+          test "$(git rev-parse HEAD)" = "d9ebcde19af6f1ebafa45bc7abfd8001361e4732"
+          git worktree add --detach "$RUNNER_TEMP/baseline" 005e26b058598d969c6d526ea066c610ee118187
+          (
+            cd "$RUNNER_TEMP/baseline"
+            uv lock --check
+            uv sync --frozen --group assurance --extra tabular --extra research --extra reporting
+            uv pip check --python .venv/bin/python
+            .venv/bin/python -m scripts.analyse_aggregate --config config/aggregate-analysis.json --output outputs/aggregate-replay-ci
+          )
+          uv lock --check
+          uv sync --frozen --group assurance --extra tabular --extra research --extra reporting
+          uv pip check --python .venv/bin/python
+          .venv/bin/python -m scripts.analyse_aggregate --config config/aggregate-analysis.json --output outputs/aggregate-replay-ci
+          .venv/bin/python - <<'PY'
+          from pathlib import Path
+          import json, sys
+          from scripts.information_provenance import verify_result
+          from quality import artifacts
+          assert sys.version_info[:3] == (3, 15, 1) and __debug__
+          root = Path.cwd()
+          original = root / 'outputs/aggregate-20261123-release'
+          fresh = root / 'outputs/aggregate-replay-ci'
+          verify_result(fresh)
+          load = lambda path: json.loads(path.read_bytes())
+          report = load(original / 'release_manifest.json')
+          new = load(fresh / 'manifest.json')
+          old = load(original / 'manifest.json')
+          assert load(root / 'config/aggregate-analysis.json')['draws'] == 20000
+          assert len(new['artifacts']) == 6
+          import csv, os
+          baseline = Path(os.environ['RUNNER_TEMP']) / 'baseline/outputs/aggregate-replay-ci'
+          verify_result(baseline)
+          prior = load(baseline / 'manifest.json')
+          print('Fresh baseline matches candidate:', prior['artifacts'] == new['artifacts'])
+          for name, digest in new['artifacts'].items():
+              if old['artifacts'].get(name) == digest:
+                  continue
+              print('Changed file', name)
+              if name.endswith('.csv'):
+                  with (original / name).open() as a, (fresh / name).open() as b:
+                      pairs = [(l,r) for x,y in zip(csv.reader(a),csv.reader(b),strict=True) for l,r in zip(x,y,strict=True) if l != r]
+                  print('Changed values',len(pairs),'largest numeric difference', max((abs(float(l)-float(r)) for l,r in pairs), default=0))
+          assert new['artifacts'] == prior['artifacts']
+          assert new['artifacts'] == old['artifacts']
+          assert new['provenance']['versions'] == old['provenance']['versions']
+          assert artifacts.output_inventory(original) == report['artifacts']
+          assert artifacts.calculation_inputs(root) == dict(report['analysis_inputs'], **{'uv.lock': artifacts.digest_file(root / 'uv.lock')})
+          print('Verified all six outputs, all retained artifacts and unchanged model inputs')
+          checked = artifacts.seal(root, original)
+          assert checked['source_commit_at_generation'] == 'd9ebcde19af6f1ebafa45bc7abfd8001361e4732'
+          assert not artifacts.verify(root, original)
+          PY
+          git hash-object outputs/aggregate-20261123-release/release_manifest.json
+          sha256sum outputs/aggregate-20261123-release/release_manifest.json
