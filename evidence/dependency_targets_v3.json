@@ -116,9 +116,9 @@
     },
     {
       "name": "pydantic",
-      "target_version": "2.14.2",
-      "source": "https://pypi.org/project/pydantic/2.14.2/",
-      "checked_on": "2026-10-31",
+      "target_version": "2.14.4",
+      "source": "https://pypi.org/project/pydantic/2.14.4/",
+      "checked_on": "2026-12-28",
       "installation": "not certified; see execution receipt"
     },
     {
