@@ -5,7 +5,7 @@ on:
   push:
     branches: ["main"]
   workflow_run: # zizmor: ignore[dangerous-triggers] Wakeup only; no triggering-run artifacts, code or success-based authority.
-    workflows: ["Private Python security", "Offline AI security"]
+    workflows: ["Private Python security", "Lean model and developer assurance"]
     types: [completed]
   workflow_dispatch:
   schedule:
@@ -26,6 +26,6 @@ jobs:
       (github.event.workflow_run.name != 'Merge conflict reconciliation' &&
        github.event.workflow_run.name != 'Estate merge conflict reconciliation' &&
        github.event.workflow_run.name != 'Reusable merge conflict reconciliation')
-    uses: edithatogo/repository-standards/.github/workflows/reusable-merge-conflict-reconcile.yml@3723466f0686592669a08f1d5f0df8f0b5e0cfa0
+    uses: edithatogo/repository-standards/.github/workflows/reusable-merge-conflict-reconcile-uv.yml@a5f4bb000798775117aa7d6b9354da4fbdaf5738
     with:
-      standards_revision: 3723466f0686592669a08f1d5f0df8f0b5e0cfa0
+      standards_revision: a5f4bb000798775117aa7d6b9354da4fbdaf5738
