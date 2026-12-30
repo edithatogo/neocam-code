@@ -11,7 +11,7 @@
     "quality/benchmark.py": "a39673d30087ec060c3ef9480ad1ae61e78984f48d97c0855d8115e6fbc558ec",
     "quality/bootstrap.py": "d41eee13df1986b037d9b328ccde4343bbbdd5acc6649c1329f181c3179903b6",
     "quality/checks.py": "0976d67860af4d2e5e3ea9627cccd304d6bf4e3c0cc210a4aa5cc33c1d35fae3",
-    "quality/cli.py": "21d5116a35e6876bf694f862a20f5f846d5fc22512d34fca467df28367cedf3f",
+    "quality/cli.py": "11296c713f91fcd0060ec7cc09cc2d0dae53d2aceb4fec3ad8d493ca5968d998",
     "quality/clinical_review.py": "fc1837cf25ef591fd48f654aa9a7acb9f61669635a6b7819a2142dc633cd483e",
     "quality/contracts.py": "cb5c746e2ec52535e1402fadc8fda9017df33185d01285e44ef7296df1b259a0",
     "quality/dependency_snapshot.py": "e73b8d5c8fa0e745958e74e67c1be4a6169aded7422da5db10b4f2a7c296e05e",
