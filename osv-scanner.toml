@@ -1,0 +1,8 @@
+# Scoped vulnerability ignore list for osv-scanner.
+# Keep this minimal: only list unfixable upstream advisories with matching
+# pip-audit ignores, and remove each entry as soon as a fixed version ships.
+
+[[IgnoredVulns]]
+id = "GHSA-rr9w-vmjp-9cg9"
+ignoreUntil = 2027-03-31
+reason = "Pillow 13.0.0 CVE-2026-137940 (CVSS 5.7, Medium) currently has no upstream fix (fix_versions: []). Matches --ignore-vuln=CVE-2026-137940 in quality/cli.py added by PR #25. Review/remove once a patched Pillow release is available."
